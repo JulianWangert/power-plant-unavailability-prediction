@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3000" height="1380" viewBox="0 0 3000 1380" role="img" aria-labelledby="title desc">
+<title id="title">Information sets, model profiles and evaluation routes</title>
+<desc id="desc">analytics.timeseries_features supplies shared resource-hour predictors and targets. known_at_t is the Primary theoretical time-t set with 387 baseline candidate predictors; source publication delays, revisions and historical forecast issue times are not replayed. known_futures is the Retrospective look-ahead sensitivity with 674 baseline candidates (+287 later-realised), leakage-permitting and non-operational. The No-Pegel sensitivity uses fixed full-baseline rows: Pegel predictors removed, station ID and distance removed. The SMARD enhancement has 10 plant-generation predictors added. Calendar/history profiles contain 18 calendar + outage-history predictors and use the full cohort + paired cohort. LightGBM uses 9 start + 9 active windows and profiles: Full, No-Pegel, Paired, SMARD; calendar/history: Full + Paired · start only. Logistic regression is the Linear onset baseline with 9 start windows and profiles: Full, No-Pegel, Paired, SMARD. The Current-state persistence rule is a Non-anticipating active-state reference with 9 active windows and profiles: Full and Paired only. The Evaluation matrix uses chronological · resource-disjoint holdouts with model-specific target and profile coverage; calendar/history: 72 onset cells.</desc>
+<defs>
+  <marker id="arrowhead-146caa" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M 0 0 L 7 3 L 0 6 z" fill="#146caa"/>
+  </marker>
+  <marker id="arrowhead-566573" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M 0 0 L 7 3 L 0 6 z" fill="#566573"/>
+  </marker>
+  <marker id="arrowhead-c2410c" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M 0 0 L 7 3 L 0 6 z" fill="#c2410c"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="3000" height="1380" fill="#ffffff"/>
+<text x="1500.0" y="58.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="50" font-weight="700" fill="#18242f">
+<tspan x="1500.0">Information sets, model profiles and evaluation routes</tspan>
+</text>
+
+<line x1="480" y1="560" x2="520" y2="560" stroke="#566573" stroke-width="4" stroke-linecap="round"/>
+<polyline id="feature-view-to-known-at-t" points="520,560 520,365 560,365" fill="none" stroke="#146caa" stroke-width="4" marker-end="url(#arrowhead-146caa)" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="feature-view-to-known-futures" points="520,560 520,715 560,715" fill="none" stroke="#c2410c" stroke-width="4" marker-end="url(#arrowhead-c2410c)" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="1215" y1="245" x2="1215" y2="1060" stroke="#566573" stroke-width="4" stroke-linecap="round"/>
+<line id="known-at-t-to-profile-bus" x1="1170" y1="365" x2="1215" y2="365" stroke="#146caa" stroke-width="4" stroke-linecap="round"/>
+<line id="known-futures-to-profile-bus" x1="1170" y1="715" x2="1215" y2="715" stroke="#c2410c" stroke-width="4" stroke-linecap="round"/>
+<line x1="1215" y1="245" x2="1260" y2="245" stroke="#566573" stroke-width="4" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<line x1="1215" y1="445" x2="1260" y2="445" stroke="#566573" stroke-width="4" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<line x1="1215" y1="645" x2="1260" y2="645" stroke="#566573" stroke-width="4" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<line x1="1215" y1="845" x2="1260" y2="845" stroke="#566573" stroke-width="4" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<line id="information-sets-to-calendar-history-profile" x1="1215" y1="1060" x2="1260" y2="1060" stroke="#566573" stroke-width="4" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<line x1="1800" y1="245" x2="1800" y2="1060" stroke="#566573" stroke-width="4" stroke-linecap="round"/>
+<line x1="1780" y1="245" x2="1800" y2="245" stroke="#566573" stroke-width="4" stroke-linecap="round"/>
+<line x1="1780" y1="445" x2="1800" y2="445" stroke="#566573" stroke-width="4" stroke-linecap="round"/>
+<line x1="1780" y1="645" x2="1800" y2="645" stroke="#566573" stroke-width="4" stroke-linecap="round"/>
+<line x1="1780" y1="845" x2="1800" y2="845" stroke="#566573" stroke-width="4" stroke-linecap="round"/>
+<line x1="1780" y1="1060" x2="1800" y2="1060" stroke="#566573" stroke-width="4" stroke-linecap="round"/>
+<line id="profiles-to-evaluation-routing" x1="1800" y1="560" x2="1830" y2="560" stroke="#566573" stroke-width="4" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<polyline id="profile-routing-to-lightgbm-model" points="2150,482 2170,482 2170,285 2220,285" fill="none" stroke="#566573" stroke-width="4" marker-end="url(#arrowhead-566573)" stroke-linecap="round" stroke-linejoin="round"/>
+<line id="profile-routing-to-logistic-model" x1="2150" y1="575" x2="2220" y2="575" stroke="#566573" stroke-width="4" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<polyline id="profile-routing-to-persistence-model" points="2150,638 2170,638 2170,865 2220,865" fill="none" stroke="#566573" stroke-width="4" marker-end="url(#arrowhead-566573)" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="feature-view" role="group" aria-label="analytics. timeseries_features">
+  <rect x="50" y="440" width="430" height="240" rx="9"
+        fill="#f4f6f8" stroke="#64748b" stroke-width="3"/>
+<text x="265.0" y="519.1" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="265.0">analytics.</tspan>
+<tspan x="265.0" dy="37.2">timeseries_features</tspan>
+</text>
+<text x="265.0" y="598.3" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#263238">
+<tspan x="265.0">Shared resource-hour rows</tspan>
+<tspan x="265.0" dy="33.6">predictors and targets</tspan>
+</text>
+</g>
+<g id="known-at-t-information-set" role="group" aria-label="known_at_t">
+  <rect x="560" y="240" width="610" height="250" rx="9"
+        fill="#e8f2fb" stroke="#146caa" stroke-width="3"/>
+<text x="865.0" y="330.6" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="33" font-weight="700" fill="#18242f">
+<tspan x="865.0">known_at_t</tspan>
+</text>
+<text x="865.0" y="367.6" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#263238">
+<tspan x="865.0">Primary theoretical time-t set</tspan>
+<tspan x="865.0" dy="32.4">387 baseline predictors</tspan>
+<tspan x="865.0" dy="32.4">Release vintages are not replayed</tspan>
+</text>
+</g>
+<g id="known-futures-information-set" role="group" aria-label="known_futures">
+  <rect x="560" y="590" width="610" height="250" rx="9"
+        fill="#fff0e8" stroke="#c2410c" stroke-width="3"/>
+<text x="865.0" y="680.6" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="33" font-weight="700" fill="#18242f">
+<tspan x="865.0">known_futures</tspan>
+</text>
+<text x="865.0" y="717.6" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#263238">
+<tspan x="865.0">674 candidates (+287 later-realised)</tspan>
+<tspan x="865.0" dy="32.4">Retrospective look-ahead sensitivity</tspan>
+<tspan x="865.0" dy="32.4">Leakage-permitting; non-operational</tspan>
+</text>
+</g>
+<g id="full-baseline-profile" role="group" aria-label="Full baseline">
+  <rect x="1260" y="160" width="520" height="170" rx="9"
+        fill="#eef2f6" stroke="#64748b" stroke-width="3"/>
+<text x="1520.0" y="226.3" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#18242f">
+<tspan x="1520.0">Full baseline</tspan>
+</text>
+<text x="1520.0" y="263.3" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#263238">
+<tspan x="1520.0">baseline predictors</tspan>
+<tspan x="1520.0" dy="32.4">full eligible cohort</tspan>
+</text>
+</g>
+<g id="no-pegel-baseline-profile" role="group" aria-label="No-Pegel sensitivity">
+  <rect x="1260" y="360" width="520" height="170" rx="9"
+        fill="#fbeef5" stroke="#a23b72" stroke-width="3"/>
+<text x="1520.0" y="426.3" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#18242f">
+<tspan x="1520.0">No-Pegel sensitivity</tspan>
+</text>
+<text x="1520.0" y="463.3" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#263238">
+<tspan x="1520.0">fixed rows; gauge bundle removed</tspan>
+<tspan x="1520.0" dy="32.4">station ID and distance removed</tspan>
+</text>
+</g>
+<g id="paired-baseline-profile" role="group" aria-label="Paired baseline">
+  <rect x="1260" y="560" width="520" height="170" rx="9"
+        fill="#eef2f6" stroke="#64748b" stroke-width="3"/>
+<text x="1520.0" y="626.3" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#18242f">
+<tspan x="1520.0">Paired baseline</tspan>
+</text>
+<text x="1520.0" y="663.3" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#263238">
+<tspan x="1520.0">baseline predictors</tspan>
+<tspan x="1520.0" dy="32.4">same rows as SMARD profile</tspan>
+</text>
+</g>
+<g id="smard-profile" role="group" aria-label="SMARD-enhanced profile">
+  <rect x="1260" y="760" width="520" height="170" rx="9"
+        fill="#e8f6f2" stroke="#0f766e" stroke-width="3"/>
+<text x="1520.0" y="826.3" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#18242f">
+<tspan x="1520.0">SMARD-enhanced profile</tspan>
+</text>
+<text x="1520.0" y="863.3" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#263238">
+<tspan x="1520.0">same paired rows</tspan>
+<tspan x="1520.0" dy="32.4">10 generation predictors added</tspan>
+</text>
+</g>
+<g id="calendar-history-profile" role="group" aria-label="Full-cohort and paired-cohort calendar and outage-history profiles">
+  <rect x="1260" y="965" width="520" height="190" rx="9"
+        fill="#eef2f6" stroke="#64748b" stroke-width="3"/>
+<text x="1520.0" y="1058.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="1520.0">Calendar/history profiles</tspan>
+</text>
+<text x="1520.0" y="1093.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="25" font-weight="400" fill="#263238">
+<tspan x="1520.0">Full and Paired cohorts</tspan>
+</text>
+</g>
+<g id="profile-routing" role="group" aria-label="Evaluation matrix">
+  <rect x="1830" y="430" width="320" height="260" rx="9"
+        fill="#f1f5f9" stroke="#475569" stroke-width="3"/>
+<text x="1990.0" y="502.3" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#18242f">
+<tspan x="1990.0">Evaluation matrix</tspan>
+</text>
+<text x="1990.0" y="535.3" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#263238">
+<tspan x="1990.0">two held-out splits</tspan>
+<tspan x="1990.0" dy="27.6">model-specific</tspan>
+<tspan x="1990.0" dy="27.6">target and profile</tspan>
+<tspan x="1990.0" dy="27.6">coverage</tspan>
+<tspan x="1990.0" dy="27.6">72 onset cells</tspan>
+</text>
+</g>
+<g id="lightgbm-model" role="group" aria-label="LightGBM">
+  <rect x="2220" y="180" width="720" height="210" rx="9"
+        fill="#f8fafc" stroke="#475569" stroke-width="3"/>
+<text x="2580.0" y="250.1" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#18242f">
+<tspan x="2580.0">LightGBM</tspan>
+</text>
+<text x="2580.0" y="287.1" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#263238">
+<tspan x="2580.0">Primary nonlinear classifier</tspan>
+<tspan x="2580.0" dy="32.4">9 onset + 9 active windows</tspan>
+<tspan x="2580.0" dy="32.4">standard profiles; calendar/history onset</tspan>
+</text>
+</g>
+<g id="logistic-model" role="group" aria-label="Logistic regression">
+  <rect x="2220" y="470" width="720" height="210" rx="9"
+        fill="#f8fafc" stroke="#475569" stroke-width="3"/>
+<text x="2580.0" y="556.3" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#18242f">
+<tspan x="2580.0">Logistic regression</tspan>
+</text>
+<text x="2580.0" y="593.3" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#263238">
+<tspan x="2580.0">Linear onset baseline</tspan>
+<tspan x="2580.0" dy="32.4">9 windows; four standard profiles</tspan>
+</text>
+</g>
+<g id="persistence-model" role="group" aria-label="Current-state persistence rule">
+  <rect x="2220" y="760" width="720" height="210" rx="9"
+        fill="#f8fafc" stroke="#475569" stroke-width="3"/>
+<text x="2580.0" y="846.3" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#18242f">
+<tspan x="2580.0">Current-state persistence rule</tspan>
+</text>
+<text x="2580.0" y="883.3" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#263238">
+<tspan x="2580.0">Active-state reference</tspan>
+<tspan x="2580.0" dy="32.4">9 windows; Full and Paired profiles</tspan>
+</text>
+</g>
+<text x="260.5" y="125.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#5a6673">
+<tspan x="260.5">Shared feature view</tspan>
+</text>
+<text x="865.5" y="125.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#5a6673">
+<tspan x="865.5">1 · Information sets</tspan>
+</text>
+<text x="1520.5" y="125.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#5a6673">
+<tspan x="1520.5">2 · Cohorts and feature profiles</tspan>
+</text>
+<text x="2580.5" y="125.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#5a6673">
+<tspan x="2580.5">3 · Target-specific evaluation</tspan>
+</text>
+<text x="45.0" y="1280.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#5a6673">
+<tspan x="45.0">Analytical-role colours</tspan>
+</text>
+<text x="2951.0" y="1280.0" text-anchor="end" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#5a6673">
+<tspan x="2951.0">Blue = primary path · orange = look-ahead path</tspan>
+</text>
+<rect x="45" y="1316" width="24" height="24" rx="4"
+      fill="#e8f2fb" stroke="#146caa" stroke-width="3"/>
+<text x="81.0" y="1335.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#263238">
+<tspan x="81.0">Primary theoretical set</tspan>
+</text>
+<rect x="610" y="1316" width="24" height="24" rx="4"
+      fill="#fff0e8" stroke="#c2410c" stroke-width="3"/>
+<text x="646.0" y="1335.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#263238">
+<tspan x="646.0">Look-ahead sensitivity</tspan>
+</text>
+<rect x="1220" y="1316" width="24" height="24" rx="4"
+      fill="#eef2f6" stroke="#64748b" stroke-width="3"/>
+<text x="1256.0" y="1335.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#263238">
+<tspan x="1256.0">Reference profile/cohort</tspan>
+</text>
+<rect x="1780" y="1316" width="24" height="24" rx="4"
+      fill="#fbeef5" stroke="#a23b72" stroke-width="3"/>
+<text x="1816.0" y="1335.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#263238">
+<tspan x="1816.0">No-Pegel ablation</tspan>
+</text>
+<rect x="2290" y="1316" width="24" height="24" rx="4"
+      fill="#e8f6f2" stroke="#0f766e" stroke-width="3"/>
+<text x="2326.0" y="1335.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#263238">
+<tspan x="2326.0">SMARD enhancement</tspan>
+</text>
+</svg>

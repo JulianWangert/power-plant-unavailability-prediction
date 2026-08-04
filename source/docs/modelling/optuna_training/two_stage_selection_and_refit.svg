@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="4000" height="1480" viewBox="0 0 4000 1480" role="img" aria-labelledby="title desc">
+<title id="title">Two-stage Optuna selection and final LightGBM refit</title>
+<desc id="desc">Each tuning arm runs 100 trials on a fixed sample capped at 160,000 rows. The natural-prevalence arm uses a target-independent reservoir, while the sampled arm uses a 1:9 case-control pool. Both use the same natural-distribution search-validation block of at most 100,000 rows. The best 5 candidates per arm are compared on the later confirmation set without additional early stopping or threshold reselection. For each arm, only the confirmed hyperparameters and fixed search-derived boosting-iteration count are transferred. The natural-prevalence arm then rereads every eligible outer-fitting row, while the sampled arm draws a fresh 1:9 pool. A new model is fitted from scratch without the Optuna row cap before separate calibration, threshold selection, and one-time testing.</desc>
+<defs>
+  <marker id="arrowhead-2e7d32" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M 0 0 L 7 3 L 0 6 z" fill="#2e7d32"/>
+  </marker>
+  <marker id="arrowhead-566573" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M 0 0 L 7 3 L 0 6 z" fill="#566573"/>
+  </marker>
+  <marker id="arrowhead-d4a72c" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M 0 0 L 7 3 L 0 6 z" fill="#d4a72c"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="4000" height="1480" fill="#ffffff"/>
+<text x="2000.0" y="58.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="50" font-weight="700" fill="#18242f">
+<tspan x="2000.0">Two-stage Optuna selection and final LightGBM refit</tspan>
+</text>
+<text x="2000.0" y="105.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#5a6673">
+<tspan x="2000.0">Both tuning arms · shared time split · arm-specific fitting populations</tspan>
+</text>
+<polyline points="680,390 760,390 760,265 850,265" fill="none" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="680,390 760,390 760,555 850,555" fill="none" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="eligible-source-to-confirmation-set" points="380,495 380,770 2450,770" fill="none" stroke="#d4a72c" stroke-width="3" marker-end="url(#arrowhead-d4a72c)" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1470,265 1560,265 1560,420 1650,420" fill="none" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1470,555 1560,555 1560,420 1650,420" fill="none" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="2250" y1="420" x2="2450" y2="420" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<polyline points="2970,420 3070,420 3070,555 3190,555" fill="none" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="2970,770 3070,770 3070,555 3190,555" fill="none" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="3530" y1="680" x2="3530" y2="905" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<line x1="730" y1="1302" x2="850" y2="1302" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<line x1="1500" y1="1302" x2="1620" y2="1302" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<polyline points="2200,1055 2200,1120 1945,1120 1945,1200" fill="none" stroke="#2e7d32" stroke-width="3" marker-end="url(#arrowhead-2e7d32)" stroke-dasharray="12 9" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="2270" y1="1302" x2="2390" y2="1302" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<line x1="2840" y1="1302" x2="2960" y2="1302" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<line x1="3460" y1="1302" x2="3580" y2="1302" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<g id="selection-eligible-source" role="group" aria-label="Chronological source rows">
+  <rect x="80" y="285" width="600" height="210" rx="9"
+        fill="#fff8dc" stroke="#d4a72c" stroke-width="3"/>
+<text x="380.0" y="375.4" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#18242f">
+<tspan x="380.0">Chronological source rows</tspan>
+</text>
+<text x="380.0" y="406.4" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#263238">
+<tspan x="380.0">One source; both arms use the same</tspan>
+<tspan x="380.0" dy="25.2">time-assigned selection blocks</tspan>
+</text>
+</g>
+<g id="selection-optuna-training-set" role="group" aria-label="Arm-specific Optuna training sample">
+  <rect x="850" y="170" width="620" height="190" rx="9"
+        fill="#eef2ff" stroke="#4f46e5" stroke-width="3"/>
+<text x="1160.0" y="225.2" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#18242f">
+<tspan x="1160.0">Arm-specific Optuna training sample</tspan>
+</text>
+<text x="1160.0" y="256.2" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#263238">
+<tspan x="1160.0">Natural-prevalence: fixed reservoir</tspan>
+<tspan x="1160.0" dy="25.2">Sampled: fixed 1:9 pool</tspan>
+<tspan x="1160.0" dy="25.2">Maximum 160,000 rows per arm; shared</tspan>
+<tspan x="1160.0" dy="25.2">by its trials</tspan>
+</text>
+</g>
+<g id="selection-search-validation-set" role="group" aria-label="Search-validation set">
+  <rect x="850" y="460" width="620" height="190" rx="9"
+        fill="#e6f0ff" stroke="#005ab5" stroke-width="3"/>
+<text x="1160.0" y="527.8" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#18242f">
+<tspan x="1160.0">Search-validation set</tspan>
+</text>
+<text x="1160.0" y="558.8" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#263238">
+<tspan x="1160.0">Shared natural-distribution block;</tspan>
+<tspan x="1160.0" dy="25.2">maximum 100,000 rows; early stopping</tspan>
+<tspan x="1160.0" dy="25.2">and ranking</tspan>
+</text>
+</g>
+<g id="selection-optuna-search" role="group" aria-label="100 Optuna trials per arm">
+  <rect x="1650" y="315" width="600" height="210" rx="9"
+        fill="#fff7e6" stroke="#c99a32" stroke-width="3"/>
+<text x="1950.0" y="405.4" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#18242f">
+<tspan x="1950.0">100 Optuna trials per arm</tspan>
+</text>
+<text x="1950.0" y="436.4" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#263238">
+<tspan x="1950.0">Search separately within each arm;</tspan>
+<tspan x="1950.0" dy="25.2">rank trials by average precision</tspan>
+</text>
+</g>
+<g id="selection-top-k" role="group" aria-label="Top 5 candidates per arm">
+  <rect x="2450" y="315" width="520" height="210" rx="9"
+        fill="#fff7e6" stroke="#c99a32" stroke-width="3"/>
+<text x="2710.0" y="392.8" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#18242f">
+<tspan x="2710.0">Top 5 candidates per arm</tspan>
+</text>
+<text x="2710.0" y="423.8" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#263238">
+<tspan x="2710.0">Advance each arm&#x27;s strongest</tspan>
+<tspan x="2710.0" dy="25.2">search results to the later</tspan>
+<tspan x="2710.0" dy="25.2">holdout</tspan>
+</text>
+</g>
+<g id="selection-confirmation-set" role="group" aria-label="Confirmation set">
+  <rect x="2450" y="670" width="520" height="200" rx="9"
+        fill="#e4fbf7" stroke="#00897b" stroke-width="3"/>
+<text x="2710.0" y="742.8" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#18242f">
+<tspan x="2710.0">Confirmation set</tspan>
+</text>
+<text x="2710.0" y="773.8" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#263238">
+<tspan x="2710.0">Shared later natural-distribution</tspan>
+<tspan x="2710.0" dy="25.2">holdout; all eligible rows by</tspan>
+<tspan x="2710.0" dy="25.2">default</tspan>
+</text>
+</g>
+<g id="selection-confirm-top-k" role="group" aria-label="Confirm Top-K per arm">
+  <rect x="3190" y="430" width="680" height="250" rx="9"
+        fill="#e4fbf7" stroke="#00897b" stroke-width="3"/>
+<text x="3530.0" y="527.8" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#18242f">
+<tspan x="3530.0">Confirm Top-K per arm</tspan>
+</text>
+<text x="3530.0" y="558.8" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#263238">
+<tspan x="3530.0">Refit each candidate with fixed</tspan>
+<tspan x="3530.0" dy="25.2">search-derived boosting iterations; no</tspan>
+<tspan x="3530.0" dy="25.2">early stopping or threshold reselection</tspan>
+</text>
+</g>
+<g id="selection-transfer-contract" role="group" aria-label="Selection-to-refit contract">
+  <rect x="780" y="905" width="2840" height="150" rx="9"
+        fill="#eef8f3" stroke="#2e7d32" stroke-width="3"/>
+<text x="2200.0" y="965.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="2200.0">Selection-to-refit contract</tspan>
+</text>
+<text x="2200.0" y="995.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#263238">
+<tspan x="2200.0">For each arm, only the confirmed hyperparameters and fixed search-derived boosting-iteration count are transferred; the fitted model is discarded</tspan>
+<tspan x="2200.0" dy="24.0">and refitted from scratch.</tspan>
+</text>
+</g>
+<g id="selection-fresh-final-source" role="group" aria-label="Fresh outer fitting interval">
+  <rect x="80" y="1200" width="650" height="205" rx="9"
+        fill="#fff8dc" stroke="#d4a72c" stroke-width="3"/>
+<text x="405.0" y="1287.9" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#18242f">
+<tspan x="405.0">Fresh outer fitting interval</tspan>
+</text>
+<text x="405.0" y="1318.9" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#263238">
+<tspan x="405.0">Reread the eligible fitting rows for both</tspan>
+<tspan x="405.0" dy="25.2">arms before the calibration purge</tspan>
+</text>
+</g>
+<g id="selection-final-sampling" role="group" aria-label="Arm-specific final fitting data">
+  <rect x="850" y="1200" width="650" height="205" rx="9"
+        fill="#eef2ff" stroke="#4f46e5" stroke-width="3"/>
+<text x="1175.0" y="1275.3" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#18242f">
+<tspan x="1175.0">Arm-specific final fitting data</tspan>
+</text>
+<text x="1175.0" y="1306.3" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#263238">
+<tspan x="1175.0">Natural-prevalence: all eligible rows</tspan>
+<tspan x="1175.0" dy="25.2">Sampled: fresh 1:9 pool</tspan>
+<tspan x="1175.0" dy="25.2">Neither retains the Optuna row cap</tspan>
+</text>
+</g>
+<g id="selection-final-refit" role="group" aria-label="Final LightGBM refit">
+  <rect x="1620" y="1200" width="650" height="205" rx="9"
+        fill="#eef8f3" stroke="#2e7d32" stroke-width="3"/>
+<text x="1945.0" y="1287.9" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#18242f">
+<tspan x="1945.0">Final LightGBM refit</tspan>
+</text>
+<text x="1945.0" y="1318.9" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#263238">
+<tspan x="1945.0">Train one new model per arm from scratch</tspan>
+<tspan x="1945.0" dy="25.2">on its fresh final fitting data</tspan>
+</text>
+</g>
+<g id="selection-calibration-set" role="group" aria-label="Calibration set">
+  <rect x="2390" y="1200" width="450" height="205" rx="9"
+        fill="#e6f0ff" stroke="#005ab5" stroke-width="3"/>
+<text x="2615.0" y="1288.6" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="2615.0">Calibration set</tspan>
+</text>
+<text x="2615.0" y="1317.6" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#263238">
+<tspan x="2615.0">Fit probability calibration</tspan>
+<tspan x="2615.0" dy="22.8">per arm</tspan>
+</text>
+</g>
+<g id="selection-threshold-selection-set" role="group" aria-label="Threshold-selection set">
+  <rect x="2960" y="1200" width="500" height="205" rx="9"
+        fill="#e4fbf7" stroke="#00897b" stroke-width="3"/>
+<text x="3210.0" y="1288.1" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#18242f">
+<tspan x="3210.0">Threshold-selection set</tspan>
+</text>
+<text x="3210.0" y="1317.1" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#263238">
+<tspan x="3210.0">Choose the MCC threshold per</tspan>
+<tspan x="3210.0" dy="22.8">arm</tspan>
+</text>
+</g>
+<g id="selection-test-set" role="group" aria-label="Test set">
+  <rect x="3580" y="1200" width="340" height="205" rx="9"
+        fill="#f4f4f5" stroke="#71717a" stroke-width="3"/>
+<text x="3750.0" y="1289.7" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="3750.0">Test set</tspan>
+</text>
+<text x="3750.0" y="1317.7" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#263238">
+<tspan x="3750.0">One-time final</tspan>
+<tspan x="3750.0" dy="21.6">evaluation per arm</tspan>
+</text>
+</g>
+<text x="80.0" y="125.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#5a6673">
+<tspan x="80.0">Stage 1 · separate search and independent confirmation per arm</tspan>
+</text>
+<text x="1580.5" y="740.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#d4a72c">
+<tspan x="1580.5">same chronological source · later holdout block</tspan>
+</text>
+<text x="80.0" y="1135.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#5a6673">
+<tspan x="80.0">Stage 2 · final refit and outer evaluation</tspan>
+</text>
+
+</svg>

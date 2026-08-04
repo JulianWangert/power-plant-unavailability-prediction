@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3200" height="1160" viewBox="0 0 3200 1160" role="img" aria-labelledby="title desc">
+<title id="title">Construction of the hourly resource panel</title>
+<desc id="desc">Six source families are prepared separately and contribute outage, resource, generation, water-level, weather, system and calendar context to one hourly resource panel. The panel contains one row per resource and UTC hour. Hydrological model inputs use original observations only; no temporally filled water-level value enters them, and gaps remain for model-specific missing-value handling. Forecast gaps are reconstructed at valid time. Planned-maintenance records support source cleaning and descriptive analysis only; predictive labels use reported unplanned outages.</desc>
+<defs>
+  <marker id="arrowhead-566573" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M 0 0 L 7 3 L 0 6 z" fill="#566573"/>
+  </marker>
+  <marker id="arrowhead-6b7785" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M 0 0 L 7 3 L 0 6 z" fill="#6b7785"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="3200" height="1160" fill="#ffffff"/>
+<text x="1600.0" y="58.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#18242f">
+<tspan x="1600.0">Construction of the hourly resource panel</tspan>
+</text>
+
+<line x1="605" y1="260" x2="710" y2="260" stroke="#6b7785" stroke-width="3" marker-end="url(#arrowhead-6b7785)" stroke-linecap="round"/>
+<line x1="1370" y1="260" x2="1475" y2="260" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<line x1="605" y1="415" x2="710" y2="415" stroke="#6b7785" stroke-width="3" marker-end="url(#arrowhead-6b7785)" stroke-linecap="round"/>
+<line x1="1370" y1="415" x2="1475" y2="415" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<line x1="605" y1="570" x2="710" y2="570" stroke="#6b7785" stroke-width="3" marker-end="url(#arrowhead-6b7785)" stroke-linecap="round"/>
+<line x1="1370" y1="570" x2="1475" y2="570" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<line x1="605" y1="725" x2="710" y2="725" stroke="#6b7785" stroke-width="3" marker-end="url(#arrowhead-6b7785)" stroke-linecap="round"/>
+<line x1="1370" y1="725" x2="1475" y2="725" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<line x1="605" y1="880" x2="710" y2="880" stroke="#6b7785" stroke-width="3" marker-end="url(#arrowhead-6b7785)" stroke-linecap="round"/>
+<line x1="1370" y1="880" x2="1475" y2="880" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<line x1="605" y1="1035" x2="710" y2="1035" stroke="#6b7785" stroke-width="3" marker-end="url(#arrowhead-6b7785)" stroke-linecap="round"/>
+<line x1="1370" y1="1035" x2="1475" y2="1035" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<line x1="2255" y1="260" x2="2350" y2="260" stroke="#566573" stroke-width="3" stroke-linecap="round"/>
+<line x1="2255" y1="415" x2="2350" y2="415" stroke="#566573" stroke-width="3" stroke-linecap="round"/>
+<line x1="2255" y1="570" x2="2350" y2="570" stroke="#566573" stroke-width="3" stroke-linecap="round"/>
+<line x1="2255" y1="725" x2="2350" y2="725" stroke="#566573" stroke-width="3" stroke-linecap="round"/>
+<line x1="2255" y1="880" x2="2350" y2="880" stroke="#566573" stroke-width="3" stroke-linecap="round"/>
+<line x1="2255" y1="1035" x2="2350" y2="1035" stroke="#566573" stroke-width="3" stroke-linecap="round"/>
+<line x1="2350" y1="260" x2="2350" y2="1035" stroke="#566573" stroke-width="3" stroke-linecap="round"/>
+<line x1="2350" y1="620" x2="2430" y2="620" stroke="#566573" stroke-width="4" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<g id="header-source" role="group" aria-label="Input data">
+  <rect x="45" y="125" width="560" height="64" rx="9"
+        fill="#f3f5f7" stroke="#637282" stroke-width="3"/>
+<text x="325.0" y="172.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="325.0">Input data</tspan>
+</text>
+</g>
+<g id="header-preparation" role="group" aria-label="Source-specific preparation">
+  <rect x="710" y="125" width="660" height="64" rx="9"
+        fill="#fff3e0" stroke="#b66a00" stroke-width="3"/>
+<text x="1040.0" y="172.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="1040.0">Source-specific preparation</tspan>
+</text>
+</g>
+<g id="header-hourly" role="group" aria-label="Contribution to the hourly panel">
+  <rect x="1475" y="125" width="780" height="64" rx="9"
+        fill="#eaf2fa" stroke="#256ba4" stroke-width="3"/>
+<text x="1865.0" y="172.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="1865.0">Contribution to the hourly panel</tspan>
+</text>
+</g>
+<g id="header-central" role="group" aria-label="Integrated output">
+  <rect x="2430" y="125" width="720" height="64" rx="9"
+        fill="#e4f4f1" stroke="#14796d" stroke-width="3"/>
+<text x="2790.0" y="172.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="2790.0">Integrated output</tspan>
+</text>
+</g>
+<g id="outage-source" role="group" aria-label="ENTSO-E outage reports">
+  <rect x="45" y="194" width="560" height="132" rx="9"
+        fill="#f3f5f7" stroke="#637282" stroke-width="3"/>
+<text x="71.0" y="237.7" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="71.0">ENTSO-E outage reports</tspan>
+</text>
+<text x="71.0" y="279.7" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#263238">
+<tspan x="71.0">event revisions and quarter-hour</tspan>
+<tspan x="71.0" dy="33.6">states</tspan>
+</text>
+</g>
+<g id="outage-preparation" role="group" aria-label="Resolve revisions and align hours">
+  <rect x="710" y="194" width="660" height="132" rx="9"
+        fill="#fff3e0" stroke="#b66a00" stroke-width="3"/>
+<text x="736.0" y="255.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="736.0">Resolve revisions and align hours</tspan>
+</text>
+<text x="736.0" y="296.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#263238">
+<tspan x="736.0">latest retained revision</tspan>
+</text>
+</g>
+<g id="outage-hourly" role="group" aria-label="Unplanned-outage state">
+  <rect x="1475" y="194" width="780" height="132" rx="9"
+        fill="#eaf2fa" stroke="#256ba4" stroke-width="3"/>
+<text x="1501.0" y="237.7" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="1501.0">Unplanned-outage state</tspan>
+</text>
+<text x="1501.0" y="279.7" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#263238">
+<tspan x="1501.0">current state and basis for future labels</tspan>
+<tspan x="1501.0" dy="33.6">planned records: cleaning and description</tspan>
+</text>
+</g>
+<g id="geo-source" role="group" aria-label="Plant registries">
+  <rect x="45" y="349" width="560" height="132" rx="9"
+        fill="#f3f5f7" stroke="#637282" stroke-width="3"/>
+<text x="71.0" y="409.5" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="71.0">Plant registries</tspan>
+</text>
+<text x="71.0" y="451.5" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#263238">
+<tspan x="71.0">ENTSO-E, OPSD and MaStR IDs</tspan>
+</text>
+</g>
+<g id="geo-preparation" role="group" aria-label="Link resources and gauge stations">
+  <rect x="710" y="349" width="660" height="132" rx="9"
+        fill="#fff3e0" stroke="#b66a00" stroke-width="3"/>
+<text x="736.0" y="393.8" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="736.0">Link resources and gauge stations</tspan>
+</text>
+<text x="736.0" y="434.8" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#263238">
+<tspan x="736.0">reviewed links define plants and assigned</tspan>
+<tspan x="736.0" dy="32.4">stations</tspan>
+</text>
+</g>
+<g id="geo-hourly" role="group" aria-label="Static resource context">
+  <rect x="1475" y="349" width="780" height="132" rx="9"
+        fill="#eaf2fa" stroke="#256ba4" stroke-width="3"/>
+<text x="1501.0" y="409.5" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="1501.0">Static resource context</tspan>
+</text>
+<text x="1501.0" y="451.5" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#263238">
+<tspan x="1501.0">identity, location, capacity and age</tspan>
+</text>
+</g>
+<g id="smard-source" role="group" aria-label="SMARD generation">
+  <rect x="45" y="504" width="560" height="132" rx="9"
+        fill="#f3f5f7" stroke="#637282" stroke-width="3"/>
+<text x="71.0" y="564.5" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="71.0">SMARD generation</tspan>
+</text>
+<text x="71.0" y="606.5" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#263238">
+<tspan x="71.0">plant and block quarter-hour series</tspan>
+</text>
+</g>
+<g id="smard-preparation" role="group" aria-label="Review matches and aggregate">
+  <rect x="710" y="504" width="660" height="132" rx="9"
+        fill="#fff3e0" stroke="#b66a00" stroke-width="3"/>
+<text x="736.0" y="548.8" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="736.0">Review matches and aggregate</tspan>
+</text>
+<text x="736.0" y="589.8" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#263238">
+<tspan x="736.0">accepted plant links; four complete quarters</tspan>
+<tspan x="736.0" dy="32.4">per hour</tspan>
+</text>
+</g>
+<g id="smard-hourly" role="group" aria-label="Plant-generation context">
+  <rect x="1475" y="504" width="780" height="132" rx="9"
+        fill="#eaf2fa" stroke="#256ba4" stroke-width="3"/>
+<text x="1501.0" y="564.5" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="1501.0">Plant-generation context</tspan>
+</text>
+<text x="1501.0" y="606.5" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#263238">
+<tspan x="1501.0">matched hourly generation</tspan>
+</text>
+</g>
+<g id="hydrology-source" role="group" aria-label="Pegelonline water levels">
+  <rect x="45" y="659" width="560" height="132" rx="9"
+        fill="#f3f5f7" stroke="#637282" stroke-width="3"/>
+<text x="71.0" y="702.7" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="71.0">Pegelonline water levels</tspan>
+</text>
+<text x="71.0" y="744.7" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#263238">
+<tspan x="71.0">station metadata and historical</tspan>
+<tspan x="71.0" dy="33.6">measurements</tspan>
+</text>
+</g>
+<g id="hydrology-preparation" role="group" aria-label="Select original observations">
+  <rect x="710" y="659" width="660" height="132" rx="9"
+        fill="#fff3e0" stroke="#b66a00" stroke-width="3"/>
+<text x="736.0" y="720.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="736.0">Select original observations</tspan>
+</text>
+<text x="736.0" y="761.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#263238">
+<tspan x="736.0">no temporal filling in model inputs</tspan>
+</text>
+</g>
+<g id="hydrology-hourly" role="group" aria-label="Water-level features">
+  <rect x="1475" y="659" width="780" height="132" rx="9"
+        fill="#eaf2fa" stroke="#256ba4" stroke-width="3"/>
+<text x="1501.0" y="719.5" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="1501.0">Water-level features</tspan>
+</text>
+<text x="1501.0" y="761.5" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#263238">
+<tspan x="1501.0">original observations; gaps remain missing</tspan>
+</text>
+</g>
+<g id="weather-source" role="group" aria-label="Weather data">
+  <rect x="45" y="814" width="560" height="132" rx="9"
+        fill="#f3f5f7" stroke="#637282" stroke-width="3"/>
+<text x="71.0" y="857.7" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="71.0">Weather data</tspan>
+</text>
+<text x="71.0" y="899.7" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#263238">
+<tspan x="71.0">historical conditions and forecast</tspan>
+<tspan x="71.0" dy="33.6">archives</tspan>
+</text>
+</g>
+<g id="weather-preparation" role="group" aria-label="Construct the weather history">
+  <rect x="710" y="814" width="660" height="132" rx="9"
+        fill="#fff3e0" stroke="#b66a00" stroke-width="3"/>
+<text x="736.0" y="875.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="736.0">Construct the weather history</tspan>
+</text>
+<text x="736.0" y="916.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#263238">
+<tspan x="736.0">archived forecasts plus reconstructed gaps</tspan>
+</text>
+</g>
+<g id="weather-hourly" role="group" aria-label="Weather context">
+  <rect x="1475" y="814" width="780" height="132" rx="9"
+        fill="#eaf2fa" stroke="#256ba4" stroke-width="3"/>
+<text x="1501.0" y="874.5" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="1501.0">Weather context</tspan>
+</text>
+<text x="1501.0" y="916.5" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#263238">
+<tspan x="1501.0">conditions and valid-time forecast features</tspan>
+</text>
+</g>
+<g id="context-source" role="group" aria-label="System and calendar data">
+  <rect x="45" y="969" width="560" height="132" rx="9"
+        fill="#f3f5f7" stroke="#637282" stroke-width="3"/>
+<text x="71.0" y="1029.5" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="71.0">System and calendar data</tspan>
+</text>
+<text x="71.0" y="1071.5" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#263238">
+<tspan x="71.0">generation, load, prices, holidays</tspan>
+</text>
+</g>
+<g id="context-preparation" role="group" aria-label="Align to completed UTC hours">
+  <rect x="710" y="969" width="660" height="132" rx="9"
+        fill="#fff3e0" stroke="#b66a00" stroke-width="3"/>
+<text x="736.0" y="1030.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="736.0">Align to completed UTC hours</tspan>
+</text>
+<text x="736.0" y="1071.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#263238">
+<tspan x="736.0">quarter-hour data require all four values</tspan>
+</text>
+</g>
+<g id="context-hourly" role="group" aria-label="System and calendar context">
+  <rect x="1475" y="969" width="780" height="132" rx="9"
+        fill="#eaf2fa" stroke="#256ba4" stroke-width="3"/>
+<text x="1501.0" y="1029.5" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#18242f">
+<tspan x="1501.0">System and calendar context</tspan>
+</text>
+<text x="1501.0" y="1071.5" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="28" font-weight="400" fill="#263238">
+<tspan x="1501.0">generation, load, prices and holidays</tspan>
+</text>
+</g>
+<g id="central-hourly-base" role="group" aria-label="Central hourly resource panel">
+  <rect x="2430" y="490" width="720" height="260" rx="9"
+        fill="#e4f4f1" stroke="#14796d" stroke-width="4"/>
+<text x="2790.0" y="599.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="38" font-weight="700" fill="#18242f">
+<tspan x="2790.0">Central hourly resource panel</tspan>
+</text>
+<text x="2790.0" y="643.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="30" font-weight="400" fill="#263238">
+<tspan x="2790.0">one row per resource × UTC hour</tspan>
+<tspan x="2790.0" dy="36.0">shared input to feature construction</tspan>
+</text>
+</g>
+
+
+</svg>

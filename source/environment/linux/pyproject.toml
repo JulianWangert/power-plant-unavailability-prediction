@@ -1,0 +1,30 @@
+[dependency-groups]
+linux = [
+	"amd-xgboost==3.1.1",
+	"build==1.5.0",
+	"cmake==4.3.2",
+	"joblib==1.5.3",
+	"lightgbm==4.6.0",
+	"matplotlib==3.10.9",
+	"ninja==1.13.0",
+	"numpy==2.4.6",
+	"optuna==4.9.0",
+	"pandas==3.0.3",
+	"psycopg2-binary==2.9.11",
+	"pyarrow==24.0.0",
+	"pybind11==3.0.4",
+	"pytest>=8.0",
+	"ruff>=0.8",
+	"scikit-learn==1.9.0",
+	"shap==0.52.0",
+	"sqlalchemy==2.0.51",
+]
+
+[tool.uv.sources]
+amd-xgboost = { index = "amd-rocm" }
+
+[[tool.uv.index]]
+name = "amd-rocm"
+url = "https://pypi.amd.com/rocm-7.0.2/simple"
+explicit = true
+ignore-error-codes = [403]

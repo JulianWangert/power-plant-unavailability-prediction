@@ -1,0 +1,522 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="2050" viewBox="0 0 1400 2050" role="img" aria-labelledby="title desc">
+<title id="title">Experimental design: information sets, profiles, and evaluation routes</title>
+<desc id="desc">A shared resource-hour panel feeds a primary time-aligned information set and an ex-post look-ahead set. The primary set follows time-t feature semantics, but release vintages and publication delays are not reconstructed, so it is not an operational historical as-of simulation. Every comparison profile is constructed separately under both information bases. The full-cohort comparison holds eligible rows fixed while removing gauge-derived predictors; the paired generation-data comparison holds the intersection cohort fixed while adding 10 SMARD plant-generation predictors. The same LightGBM model family also evaluates a 72-cell calendar/history profile route using 18 plant-type, calendar, current-outage-state and causal outage-history predictors on both the full and paired cohorts under both information bases. Nine onset-label and nine active-state label windows are evaluated with separate chronological and resource-disjoint holdouts. The evaluation matrix includes every supported model, profile, and target combination.</desc>
+<defs>
+  <marker id="arrowhead-146caa" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M 0 0 L 7 3 L 0 6 z" fill="#146caa"/>
+  </marker>
+  <marker id="arrowhead-566573" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M 0 0 L 7 3 L 0 6 z" fill="#566573"/>
+  </marker>
+  <marker id="arrowhead-c2410c" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto" markerUnits="strokeWidth">
+    <path d="M 0 0 L 7 3 L 0 6 z" fill="#c2410c"/>
+  </marker>
+</defs>
+<rect x="0" y="0" width="1400" height="2050" fill="#ffffff"/>
+<text x="700.0" y="58.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="32" font-weight="700" fill="#18242f">
+<tspan x="700.0">Experimental design: information sets, profiles, and evaluation routes</tspan>
+</text>
+
+<line x1="700" y1="245" x2="700" y2="285" stroke="#566573" stroke-width="4" stroke-linecap="round"/>
+<polyline id="feature-view-to-known-at-t" points="700,285 362,285 362,350" fill="none" stroke="#146caa" stroke-width="4" marker-end="url(#arrowhead-146caa)" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="feature-view-to-known-futures" points="700,285 1037,285 1037,350" fill="none" stroke="#c2410c" stroke-width="4" marker-end="url(#arrowhead-c2410c)" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="known-at-t-to-profile-scope" points="362,520 362,540 500,540 500,565" fill="none" stroke="#146caa" stroke-width="4" marker-end="url(#arrowhead-146caa)" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="known-futures-to-profile-scope" points="1037,520 1037,540 900,540 900,565" fill="none" stroke="#c2410c" stroke-width="4" marker-end="url(#arrowhead-c2410c)" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="700" y1="640" x2="700" y2="725" stroke="#566573" stroke-width="4" stroke-linecap="round"/>
+<polyline id="scope-to-full-cohort-family" points="700,725 365,725 365,740" fill="none" stroke="#566573" stroke-width="4" marker-end="url(#arrowhead-566573)" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="scope-to-paired-cohort-family" points="700,725 1035,725 1035,740" fill="none" stroke="#566573" stroke-width="4" marker-end="url(#arrowhead-566573)" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="365,825 365,840 197,840 197,855" fill="none" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="365,825 365,840 532,840 532,855" fill="none" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1035,825 1035,840 867,840 867,855" fill="none" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1035,825 1035,840 1202,840 1202,855" fill="none" stroke="#566573" stroke-width="3" marker-end="url(#arrowhead-566573)" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="197" y1="955" x2="197" y2="985" stroke="#566573" stroke-width="3" stroke-linecap="round"/>
+<line x1="532" y1="955" x2="532" y2="985" stroke="#566573" stroke-width="3" stroke-linecap="round"/>
+<line x1="867" y1="955" x2="867" y2="985" stroke="#566573" stroke-width="3" stroke-linecap="round"/>
+<line x1="1202" y1="955" x2="1202" y2="985" stroke="#566573" stroke-width="3" stroke-linecap="round"/>
+<line x1="197" y1="985" x2="1202" y2="985" stroke="#566573" stroke-width="3" stroke-linecap="round"/>
+<line x1="700" y1="985" x2="700" y2="1055" stroke="#566573" stroke-width="4" stroke-linecap="round"/>
+<polyline id="profiles-to-target-variants" points="700,1055 365,1055 365,1080" fill="none" stroke="#566573" stroke-width="4" marker-end="url(#arrowhead-566573)" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline id="profiles-to-holdout-schemes" points="700,1055 1035,1055 1035,1080" fill="none" stroke="#566573" stroke-width="4" marker-end="url(#arrowhead-566573)" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="365,1200 365,1250 700,1250" fill="none" stroke="#566573" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="1035,1200 1035,1250 700,1250" fill="none" stroke="#566573" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<line id="evaluation-to-coverage-matrix" x1="700" y1="1250" x2="700" y2="1335" stroke="#566573" stroke-width="4" marker-end="url(#arrowhead-566573)" stroke-linecap="round"/>
+<g id="feature-view" role="group" aria-label="Shared resource-hour panel">
+  <rect x="250" y="140" width="900" height="105" rx="9"
+        fill="#f4f6f8" stroke="#64748b" stroke-width="3"/>
+<text x="700.0" y="190.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#18242f">
+<tspan x="700.0">Shared resource-hour panel</tspan>
+</text>
+<text x="700.0" y="220.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#263238">
+<tspan x="700.0">Predictors and target labels</tspan>
+</text>
+</g>
+<g id="known-at-t-information-set" role="group" aria-label="Primary time-aligned set">
+  <rect x="50" y="350" width="625" height="170" rx="9"
+        fill="#e8f2fb" stroke="#146caa" stroke-width="3"/>
+<text x="362.5" y="421.6" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#18242f">
+<tspan x="362.5">Primary time-aligned set</tspan>
+</text>
+<text x="362.5" y="450.6" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#263238">
+<tspan x="362.5">known_at_t · time-t feature semantics</tspan>
+<tspan x="362.5" dy="22.8">No release-vintage replay; not operational as-of</tspan>
+</text>
+</g>
+<g id="known-futures-information-set" role="group" aria-label="Ex-post look-ahead set">
+  <rect x="725" y="350" width="625" height="170" rx="9"
+        fill="#fff0e8" stroke="#c2410c" stroke-width="3"/>
+<text x="1037.5" y="421.6" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#18242f">
+<tspan x="1037.5">Ex-post look-ahead set</tspan>
+</text>
+<text x="1037.5" y="450.6" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#263238">
+<tspan x="1037.5">known_futures · later-realised information</tspan>
+<tspan x="1037.5" dy="22.8">Leakage-permitting; non-operational</tspan>
+</text>
+</g>
+<g id="known-at-t-predictor-count" role="group" aria-label="387 baseline candidate predictors">
+  <rect x="485" y="365" width="165" height="38" rx="9"
+        fill="#ffffff" stroke="#146caa" stroke-width="2"/>
+<text x="505.0" y="391.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#18242f">
+<tspan x="505.0">387 predictors</tspan>
+</text>
+</g>
+<g id="known-futures-predictor-count" role="group" aria-label="674 baseline candidates including 287 later-realised predictors">
+  <rect x="1160" y="365" width="165" height="38" rx="9"
+        fill="#ffffff" stroke="#c2410c" stroke-width="2"/>
+<text x="1180.0" y="391.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#18242f">
+<tspan x="1180.0">674 predictors</tspan>
+</text>
+</g>
+<g id="information-basis-profile-scope" role="group" aria-label="Both information bases × every comparison profile">
+  <rect x="240" y="565" width="920" height="75" rx="9"
+        fill="#ffffff" stroke="#475569" stroke-width="3"/>
+<text x="700.0" y="599.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#18242f">
+<tspan x="700.0">Both information bases × every comparison profile</tspan>
+</text>
+<text x="700.0" y="626.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#263238">
+<tspan x="700.0">Profiles are constructed and evaluated separately under each basis</tspan>
+</text>
+</g>
+<g id="full-cohort-comparison-family" role="group" aria-label="Full-cohort gauge comparison">
+  <rect x="50" y="740" width="630" height="85" rx="9"
+        fill="#f8fafc" stroke="#475569" stroke-width="3"/>
+<text x="365.0" y="780.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#18242f">
+<tspan x="365.0">Full-cohort gauge comparison</tspan>
+</text>
+<text x="365.0" y="808.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#263238">
+<tspan x="365.0">Row cohort: all eligible resource-hours</tspan>
+</text>
+</g>
+<g id="paired-smard-comparison-family" role="group" aria-label="Paired generation-data comparison">
+  <rect x="720" y="740" width="630" height="85" rx="9"
+        fill="#f8fafc" stroke="#475569" stroke-width="3"/>
+<text x="1035.0" y="769.2" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#18242f">
+<tspan x="1035.0">Paired generation-data comparison</tspan>
+</text>
+<text x="1035.0" y="797.2" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#263238">
+<tspan x="1035.0">Rows with complete baseline and SMARD generation</tspan>
+<tspan x="1035.0" dy="21.6">coverage</tspan>
+</text>
+</g>
+<g id="full-baseline-profile" role="group" aria-label="Baseline">
+  <rect x="50" y="855" width="295" height="100" rx="9"
+        fill="#eef2f6" stroke="#64748b" stroke-width="3"/>
+<text x="197.5" y="902.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#18242f">
+<tspan x="197.5">Baseline</tspan>
+</text>
+<text x="197.5" y="930.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#263238">
+<tspan x="197.5">Baseline predictors</tspan>
+</text>
+</g>
+<g id="no-pegel-baseline-profile" role="group" aria-label="No-gauge ablation">
+  <rect x="385" y="855" width="295" height="100" rx="9"
+        fill="#fbeef5" stroke="#a23b72" stroke-width="3"/>
+<text x="532.5" y="891.2" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#18242f">
+<tspan x="532.5">No-gauge ablation</tspan>
+</text>
+<text x="532.5" y="919.2" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#263238">
+<tspan x="532.5">Gauge-derived predictors</tspan>
+<tspan x="532.5" dy="21.6">removed</tspan>
+</text>
+</g>
+<g id="paired-baseline-profile" role="group" aria-label="Paired baseline">
+  <rect x="720" y="855" width="295" height="100" rx="9"
+        fill="#eef2f6" stroke="#64748b" stroke-width="3"/>
+<text x="867.5" y="902.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#18242f">
+<tspan x="867.5">Paired baseline</tspan>
+</text>
+<text x="867.5" y="930.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#263238">
+<tspan x="867.5">Baseline predictors</tspan>
+</text>
+</g>
+<g id="smard-profile" role="group" aria-label="SMARD-enhanced">
+  <rect x="1055" y="855" width="295" height="100" rx="9"
+        fill="#e8f6f2" stroke="#0f766e" stroke-width="3"/>
+<text x="1202.5" y="891.2" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#18242f">
+<tspan x="1202.5">SMARD-enhanced</tspan>
+</text>
+<text x="1202.5" y="919.2" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#263238">
+<tspan x="1202.5">+10 plant-generation</tspan>
+<tspan x="1202.5" dy="21.6">predictors</tspan>
+</text>
+</g>
+<g id="target-variants" role="group" aria-label="Target variants">
+  <rect x="50" y="1080" width="630" height="120" rx="9"
+        fill="#f8fafc" stroke="#475569" stroke-width="3"/>
+<text x="365.0" y="1125.6" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#18242f">
+<tspan x="365.0">Target variants</tspan>
+</text>
+<text x="365.0" y="1154.6" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#263238">
+<tspan x="365.0">Onset: 9 label windows</tspan>
+<tspan x="365.0" dy="22.8">Active state: 9 label windows</tspan>
+</text>
+</g>
+<g id="holdout-schemes" role="group" aria-label="Two held-out evaluation schemes">
+  <rect x="720" y="1080" width="630" height="120" rx="9"
+        fill="#f8fafc" stroke="#475569" stroke-width="3"/>
+<text x="1035.0" y="1125.6" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#18242f">
+<tspan x="1035.0">Two held-out evaluation schemes</tspan>
+</text>
+<text x="1035.0" y="1154.6" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#263238">
+<tspan x="1035.0">Chronological split</tspan>
+<tspan x="1035.0" dy="22.8">Resource-disjoint split</tspan>
+</text>
+</g>
+<g id="coverage-matrix-model-header" role="group" aria-label="Model">
+  <rect x="50" y="1335" width="220" height="115" rx="0"
+        fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="160.0" y="1402.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#18242f">
+<tspan x="160.0">Model</tspan>
+</text>
+</g>
+<g id="coverage-matrix-route-header" role="group" aria-label="Profile route">
+  <rect x="270" y="1335" width="180" height="115" rx="0"
+        fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="360.0" y="1401.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#18242f">
+<tspan x="360.0">Profile route</tspan>
+</text>
+</g>
+<g id="coverage-matrix-profile-group" role="group" aria-label="Cohort/profile coverage">
+  <rect x="450" y="1335" width="550" height="55" rx="0"
+        fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="725.0" y="1371.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#18242f">
+<tspan x="725.0">Cohort/profile coverage</tspan>
+</text>
+</g>
+<g id="coverage-matrix-target-group" role="group" aria-label="Target variants">
+  <rect x="1000" y="1335" width="350" height="55" rx="0"
+        fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+<text x="1175.0" y="1371.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#18242f">
+<tspan x="1175.0">Target variants</tspan>
+</text>
+</g>
+<g id="coverage-matrix-full-header" role="group" aria-label="Full">
+  <rect x="450" y="1390" width="140" height="60" rx="0"
+        fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="520.0" y="1428.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#18242f">
+<tspan x="520.0">Full</tspan>
+</text>
+</g>
+<g id="coverage-matrix-no-gauge-header" role="group" aria-label="No-gauge">
+  <rect x="590" y="1390" width="135" height="60" rx="0"
+        fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="657.5" y="1428.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#18242f">
+<tspan x="657.5">No-gauge</tspan>
+</text>
+</g>
+<g id="coverage-matrix-paired-header" role="group" aria-label="Paired">
+  <rect x="725" y="1390" width="140" height="60" rx="0"
+        fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="795.0" y="1428.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#18242f">
+<tspan x="795.0">Paired</tspan>
+</text>
+</g>
+<g id="coverage-matrix-smard-header" role="group" aria-label="SMARD">
+  <rect x="865" y="1390" width="135" height="60" rx="0"
+        fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="932.5" y="1428.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#18242f">
+<tspan x="932.5">SMARD</tspan>
+</text>
+</g>
+<g id="coverage-matrix-onset-header" role="group" aria-label="Onset">
+  <rect x="1000" y="1390" width="175" height="60" rx="0"
+        fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="1087.5" y="1428.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#18242f">
+<tspan x="1087.5">Onset</tspan>
+</text>
+</g>
+<g id="coverage-matrix-active-header" role="group" aria-label="Active">
+  <rect x="1175" y="1390" width="175" height="60" rx="0"
+        fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="1262.5" y="1428.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#18242f">
+<tspan x="1262.5">Active</tspan>
+</text>
+</g>
+<g id="coverage-matrix-lightgbm-label" role="group" aria-label="LightGBM">
+  <rect x="50" y="1450" width="220" height="160" rx="0"
+        fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="160.0" y="1538.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#18242f">
+<tspan x="160.0">LightGBM</tspan>
+</text>
+</g>
+<g id="coverage-matrix-lightgbm-route" role="group" aria-label="Standard profiles">
+  <rect x="270" y="1450" width="180" height="80" rx="0"
+        fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="360.0" y="1488.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#18242f">
+<tspan x="360.0">Standard</tspan>
+<tspan x="360.0" dy="18.0">profiles</tspan>
+</text>
+</g>
+<g id="coverage-matrix-lightgbm-full" role="group" aria-label="LightGBM, Standard profiles, Full: included">
+  <rect x="450" y="1450" width="140" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="520.0" y="1502.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="520.0">✓</tspan>
+</text>
+</g>
+<g id="coverage-matrix-lightgbm-no-gauge" role="group" aria-label="LightGBM, Standard profiles, No-gauge: included">
+  <rect x="590" y="1450" width="135" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="657.5" y="1502.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="657.5">✓</tspan>
+</text>
+</g>
+<g id="coverage-matrix-lightgbm-paired" role="group" aria-label="LightGBM, Standard profiles, Paired: included">
+  <rect x="725" y="1450" width="140" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="795.0" y="1502.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="795.0">✓</tspan>
+</text>
+</g>
+<g id="coverage-matrix-lightgbm-smard" role="group" aria-label="LightGBM, Standard profiles, SMARD: included">
+  <rect x="865" y="1450" width="135" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="932.5" y="1502.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="932.5">✓</tspan>
+</text>
+</g>
+<g id="coverage-matrix-lightgbm-onset" role="group" aria-label="LightGBM, Standard profiles, Onset: included">
+  <rect x="1000" y="1450" width="175" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="1087.5" y="1502.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="1087.5">✓</tspan>
+</text>
+</g>
+<g id="coverage-matrix-lightgbm-active" role="group" aria-label="LightGBM, Standard profiles, Active: included">
+  <rect x="1175" y="1450" width="175" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="1262.5" y="1502.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="1262.5">✓</tspan>
+</text>
+</g>
+<g id="coverage-matrix-lightgbm-calendar-history-route" role="group" aria-label="Calendar/history profiles">
+  <rect x="270" y="1530" width="180" height="80" rx="0"
+        fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="360.0" y="1568.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#18242f">
+<tspan x="360.0">Calendar/history</tspan>
+<tspan x="360.0" dy="18.0">profiles</tspan>
+</text>
+</g>
+<g id="coverage-matrix-lightgbm-calendar-history-full" role="group" aria-label="LightGBM, Calendar/history profiles, Full: included">
+  <rect x="450" y="1530" width="140" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="520.0" y="1582.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="520.0">✓</tspan>
+</text>
+</g>
+<g id="coverage-matrix-lightgbm-calendar-history-no-gauge" role="group" aria-label="LightGBM, Calendar/history profiles, No-gauge: not included">
+  <rect x="590" y="1530" width="135" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="657.5" y="1582.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="657.5">–</tspan>
+</text>
+</g>
+<g id="coverage-matrix-lightgbm-calendar-history-paired" role="group" aria-label="LightGBM, Calendar/history profiles, Paired: included">
+  <rect x="725" y="1530" width="140" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="795.0" y="1582.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="795.0">✓</tspan>
+</text>
+</g>
+<g id="coverage-matrix-lightgbm-calendar-history-smard" role="group" aria-label="LightGBM, Calendar/history profiles, SMARD: not included">
+  <rect x="865" y="1530" width="135" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="932.5" y="1582.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="932.5">–</tspan>
+</text>
+</g>
+<g id="coverage-matrix-lightgbm-calendar-history-onset" role="group" aria-label="LightGBM, Calendar/history profiles, Onset: included">
+  <rect x="1000" y="1530" width="175" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="1087.5" y="1582.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="1087.5">✓</tspan>
+</text>
+</g>
+<g id="coverage-matrix-lightgbm-calendar-history-active" role="group" aria-label="LightGBM, Calendar/history profiles, Active: not included">
+  <rect x="1175" y="1530" width="175" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="1262.5" y="1582.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="1262.5">–</tspan>
+</text>
+</g>
+<g id="coverage-matrix-logistic-regression-label" role="group" aria-label="Logistic regression">
+  <rect x="50" y="1610" width="220" height="80" rx="0"
+        fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="160.0" y="1658.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#18242f">
+<tspan x="160.0">Logistic regression</tspan>
+</text>
+</g>
+<g id="coverage-matrix-logistic-regression-route" role="group" aria-label="Standard profiles">
+  <rect x="270" y="1610" width="180" height="80" rx="0"
+        fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="360.0" y="1648.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#18242f">
+<tspan x="360.0">Standard</tspan>
+<tspan x="360.0" dy="18.0">profiles</tspan>
+</text>
+</g>
+<g id="coverage-matrix-logistic-regression-full" role="group" aria-label="Logistic regression, Standard profiles, Full: included">
+  <rect x="450" y="1610" width="140" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="520.0" y="1662.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="520.0">✓</tspan>
+</text>
+</g>
+<g id="coverage-matrix-logistic-regression-no-gauge" role="group" aria-label="Logistic regression, Standard profiles, No-gauge: included">
+  <rect x="590" y="1610" width="135" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="657.5" y="1662.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="657.5">✓</tspan>
+</text>
+</g>
+<g id="coverage-matrix-logistic-regression-paired" role="group" aria-label="Logistic regression, Standard profiles, Paired: included">
+  <rect x="725" y="1610" width="140" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="795.0" y="1662.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="795.0">✓</tspan>
+</text>
+</g>
+<g id="coverage-matrix-logistic-regression-smard" role="group" aria-label="Logistic regression, Standard profiles, SMARD: included">
+  <rect x="865" y="1610" width="135" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="932.5" y="1662.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="932.5">✓</tspan>
+</text>
+</g>
+<g id="coverage-matrix-logistic-regression-onset" role="group" aria-label="Logistic regression, Standard profiles, Onset: included">
+  <rect x="1000" y="1610" width="175" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="1087.5" y="1662.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="1087.5">✓</tspan>
+</text>
+</g>
+<g id="coverage-matrix-logistic-regression-active" role="group" aria-label="Logistic regression, Standard profiles, Active: not included">
+  <rect x="1175" y="1610" width="175" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="1262.5" y="1662.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="1262.5">–</tspan>
+</text>
+</g>
+<g id="coverage-matrix-persistence-label" role="group" aria-label="Persistence">
+  <rect x="50" y="1690" width="220" height="80" rx="0"
+        fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="160.0" y="1738.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#18242f">
+<tspan x="160.0">Persistence</tspan>
+</text>
+</g>
+<g id="coverage-matrix-persistence-route" role="group" aria-label="Reference profiles">
+  <rect x="270" y="1690" width="180" height="80" rx="0"
+        fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+<text x="360.0" y="1728.5" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="700" fill="#18242f">
+<tspan x="360.0">Reference</tspan>
+<tspan x="360.0" dy="18.0">profiles</tspan>
+</text>
+</g>
+<g id="coverage-matrix-persistence-full" role="group" aria-label="Persistence, Reference profiles, Full: included">
+  <rect x="450" y="1690" width="140" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="520.0" y="1742.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="520.0">✓</tspan>
+</text>
+</g>
+<g id="coverage-matrix-persistence-no-gauge" role="group" aria-label="Persistence, Reference profiles, No-gauge: not included">
+  <rect x="590" y="1690" width="135" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="657.5" y="1742.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="657.5">–</tspan>
+</text>
+</g>
+<g id="coverage-matrix-persistence-paired" role="group" aria-label="Persistence, Reference profiles, Paired: included">
+  <rect x="725" y="1690" width="140" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="795.0" y="1742.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="795.0">✓</tspan>
+</text>
+</g>
+<g id="coverage-matrix-persistence-smard" role="group" aria-label="Persistence, Reference profiles, SMARD: not included">
+  <rect x="865" y="1690" width="135" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="932.5" y="1742.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="932.5">–</tspan>
+</text>
+</g>
+<g id="coverage-matrix-persistence-onset" role="group" aria-label="Persistence, Reference profiles, Onset: not included">
+  <rect x="1000" y="1690" width="175" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="1087.5" y="1742.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="1087.5">–</tspan>
+</text>
+</g>
+<g id="coverage-matrix-persistence-active" role="group" aria-label="Persistence, Reference profiles, Active: included">
+  <rect x="1175" y="1690" width="175" height="80" rx="0"
+        fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="1262.5" y="1742.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="1262.5">✓</tspan>
+</text>
+</g>
+<text x="50.0" y="115.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#5a6673">
+<tspan x="50.0">1 · Shared resource-hour panel</tspan>
+</text>
+<text x="50.0" y="320.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#5a6673">
+<tspan x="50.0">2 · Information basis</tspan>
+</text>
+<text x="50.0" y="690.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#5a6673">
+<tspan x="50.0">3 · Row cohorts and predictor-profile comparisons</tspan>
+</text>
+<text x="50.0" y="1045.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#5a6673">
+<tspan x="50.0">4 · Target variants and evaluation schemes</tspan>
+</text>
+<text x="50.0" y="1305.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#5a6673">
+<tspan x="50.0">5 · Model × profile and target evaluation matrix</tspan>
+</text>
+<text x="30.0" y="1840.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#5a6673">
+<tspan x="30.0">Analytical-role colours</tspan>
+</text>
+<text x="1371.0" y="1840.0" text-anchor="end" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#5a6673">
+<tspan x="1371.0">Blue = primary path · orange = ex-post path</tspan>
+</text>
+<rect x="30" y="1876" width="24" height="24" rx="4"
+      fill="#e8f2fb" stroke="#146caa" stroke-width="3"/>
+<text x="66.0" y="1895.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#263238">
+<tspan x="66.0">Primary set</tspan>
+</text>
+<rect x="265" y="1876" width="24" height="24" rx="4"
+      fill="#fff0e8" stroke="#c2410c" stroke-width="3"/>
+<text x="301.0" y="1895.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#263238">
+<tspan x="301.0">Ex-post set</tspan>
+</text>
+<rect x="500" y="1876" width="24" height="24" rx="4"
+      fill="#eef2f6" stroke="#64748b" stroke-width="3"/>
+<text x="536.0" y="1895.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#263238">
+<tspan x="536.0">Baseline profile</tspan>
+</text>
+<rect x="760" y="1876" width="24" height="24" rx="4"
+      fill="#fbeef5" stroke="#a23b72" stroke-width="3"/>
+<text x="796.0" y="1895.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#263238">
+<tspan x="796.0">No-gauge ablation</tspan>
+</text>
+<rect x="1060" y="1876" width="24" height="24" rx="4"
+      fill="#e8f6f2" stroke="#0f766e" stroke-width="3"/>
+<text x="1096.0" y="1895.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#263238">
+<tspan x="1096.0">SMARD enhancement</tspan>
+</text>
+</svg>

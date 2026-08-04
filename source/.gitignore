@@ -1,0 +1,59 @@
+# Daten und generierte Ergebnisse
+/data/*
+!/data/.gitkeep
+/outputs/*
+
+# Lokale Konfiguration und Secrets
+.env
+.env.*
+!.env.sample
+!**/.env.sample
+
+# Python-Caches, Tests und Build-Artefakte
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.coverage
+coverage.xml
+htmlcov/
+*.egg-info/
+.eggs/
+*.egg
+build/
+dist/
+pip-wheel-metadata/
+
+# Lokale Python-Umgebungen
+/.conda/
+/.venv/
+/env/
+/venv/
+
+# Datenbank-, Cache- und Modellartefakte
+.cache/
+.cache.sqlite*
+*.sqlite
+*.sqlite3
+*.parquet
+*.feather
+*.joblib
+*.pkl
+*.pickle
+*.tmp
+*.log
+/tmp/
+
+# Lokal erzeugte Graphify-Artefakte; nur die Nutzungsdokumentation versionieren
+/docs/graphify/**
+!/docs/graphify/README.md
+
+# Editor- und Betriebssystemdateien
+/.vscode/
+/.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

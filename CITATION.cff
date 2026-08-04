@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the thesis and software snapshot."
+title: "Predicting Power-Plant Unavailability in Germany"
+type: software
+authors:
+  - family-names: Wangert
+    given-names: Julian
+repository-code: "https://github.com/JulianWangert/power-plant-unavailability-prediction"
+url: "https://github.com/JulianWangert/power-plant-unavailability-prediction"
+version: 1.0.0
+date-released: 2026-08-04
+abstract: >-
+  Bachelor thesis and reproducible research implementation for predicting
+  reported German power-plant unavailability from operational,
+  environmental, and resource-specific time-series data.
+keywords:
+  - power-plant unavailability
+  - outage prediction
+  - energy systems
+  - time-series classification
+  - LightGBM
+  - PostgreSQL
+preferred-citation:
+  type: thesis
+  title: "Modelling expected and unexpected outages of power plants in Germany"
+  authors:
+    - family-names: Wangert
+      given-names: Julian
+  thesis-type: "Bachelor's thesis"
+  institution:
+    name: "University of Duisburg-Essen"
+  year: 2026
+  url: "https://github.com/JulianWangert/power-plant-unavailability-prediction/blob/main/thesis/Modelling_Power_Plant_Outages_in_Germany.pdf"

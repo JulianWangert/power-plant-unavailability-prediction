@@ -1,0 +1,778 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3142" height="1921" viewBox="0 0 3142 1921" role="img" aria-labelledby="title desc">
+  <title id="title">PostgreSQL ER Model</title>
+  <desc id="desc">Database relations grouped by schema. Table-like relations, views and materialized views use distinct fills; dashed dark-gray arrows are view dependencies.</desc>
+  <defs>
+    <marker id="arrow-dependency" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="#4b5563" />
+    </marker>
+    <marker id="arrow-fk" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth">
+      <path d="M 0 0 L 8 4 L 0 8 z" fill="#1f6feb" />
+    </marker>
+  </defs>
+  <style>
+    svg { font-family: "DejaVu Sans", sans-serif; }
+    .diagram-title { fill: #1f2328; font-size: 20px; font-weight: 700; }
+    .diagram-subtitle { fill: #57606a; font-size: 11px; }
+    .legend text { fill: #24292f; font-size: 10.5px; }
+    .legend-swatch { stroke-width: 1.2; }
+    .legend-swatch.table { fill: #f6f8fa; stroke: #57606a; }
+    .legend-swatch.view { fill: #fff8f0; stroke: #bc6c25; }
+    .legend-swatch.materialized-view { fill: #f1f8ff; stroke: #0969da; }
+    .legend-line { fill: none; stroke-linecap: round; }
+    .legend-line.fk { stroke: #1f6feb; stroke-width: 1.7; }
+    .legend-line.dependency { stroke: #4b5563; stroke-width: 1.4; stroke-dasharray: 4 4; }
+    .schema-title { fill: #22272e; font-size: 14px; font-weight: 700; }
+    .schema-count { fill: #6e7781; font-size: 11px; }
+    .edge { fill: none; opacity: 0.9; stroke-linecap: round; stroke-linejoin: round; }
+    .edge.dependency { stroke: #4b5563; stroke-width: 1.4; stroke-dasharray: 4 4; }
+    .edge.fk { stroke: #1f6feb; stroke-width: 1.7; }
+    .node rect { stroke-width: 1.2; }
+    .node.table rect, .node.partitioned_table rect, .node.foreign_table rect { fill: #f6f8fa; stroke: #57606a; }
+    .node.view rect { fill: #fff8f0; stroke: #bc6c25; }
+    .node.materialized_view rect { fill: #f1f8ff; stroke: #0969da; }
+    .node-title { fill: #24292f; font-size: 12px; font-weight: 700; }
+    .node-type { fill: #6e7781; font-size: 10px; text-transform: uppercase; }
+    .node-column { fill: #24292f; font-size: 10.5px; }
+    .node-divider { stroke: rgba(27,31,36,0.14); stroke-width: 1; }
+  </style>
+  <rect width="3142" height="1921" fill="#ffffff" />
+  <text class="diagram-title" x="32" y="32">PostgreSQL ER model</text>
+  <text class="diagram-subtitle" x="32" y="51">60 relations across 9 schemas; 82 view dependencies</text>
+  <g class="legend" aria-label="Diagram legend">
+    <rect class="legend-swatch table" x="32" y="69" width="18" height="12" rx="2" />
+    <text x="58" y="79">Table</text>
+    <rect class="legend-swatch view" x="130" y="69" width="18" height="12" rx="2" />
+    <text x="156" y="79">View</text>
+    <rect class="legend-swatch materialized-view" x="216" y="69" width="18" height="12" rx="2" />
+    <text x="242" y="79">Materialized view</text>
+    <line class="legend-line dependency" x1="405" y1="75" x2="443" y2="75" marker-end="url(#arrow-dependency)" />
+    <text x="456" y="79">View dependency</text>
+  </g>
+    <text class="schema-title" x="32" y="199">analytics</text>
+    <text class="schema-count" x="32" y="215">4 relations</text>
+    <text class="schema-title" x="378" y="199">entsoe</text>
+    <text class="schema-count" x="378" y="215">16 relations</text>
+    <text class="schema-title" x="724" y="199">geo</text>
+    <text class="schema-count" x="724" y="215">10 relations</text>
+    <text class="schema-title" x="1070" y="199">market</text>
+    <text class="schema-count" x="1070" y="215">1 relations</text>
+    <text class="schema-title" x="1416" y="199">ml</text>
+    <text class="schema-count" x="1416" y="215">4 relations</text>
+    <text class="schema-title" x="1762" y="199">open_meteo</text>
+    <text class="schema-count" x="1762" y="215">8 relations</text>
+    <text class="schema-title" x="2108" y="199">pegel_online</text>
+    <text class="schema-count" x="2108" y="215">11 relations</text>
+    <text class="schema-title" x="2454" y="199">ref</text>
+    <text class="schema-count" x="2454" y="215">1 relations</text>
+    <text class="schema-title" x="2800" y="199">smard</text>
+    <text class="schema-count" x="2800" y="215">5 relations</text>
+    <g class="node materialized_view" aria-label="analytics.smard_generation_by_resource_hour; MATERIALIZED VIEW">
+      <title>analytics.smard_generation_by_resource_hour (MATERIALIZED VIEW)</title>
+      <rect x="32" y="228" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="44" y="248">
+        <tspan x="44" y="248">analytics.smard_generation_by_resource_hour</tspan>
+      </text>
+      <text class="node-type" x="44" y="264">MATERIALIZED VIEW</text>
+      <line class="node-divider" x1="32" y1="270" x2="322" y2="270" />
+      <text class="node-column" x="44" y="288"><title>analytics.smard_generation_by_resource_hour</title>MATERIALIZED VIEW</text>
+    </g>
+    <g class="node materialized_view" aria-label="analytics.timeseries; MATERIALIZED VIEW">
+      <title>analytics.timeseries (MATERIALIZED VIEW)</title>
+      <rect x="32" y="320" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="44" y="340">
+        <tspan x="44" y="340">analytics.timeseries</tspan>
+      </text>
+      <text class="node-type" x="44" y="356">MATERIALIZED VIEW</text>
+      <line class="node-divider" x1="32" y1="362" x2="322" y2="362" />
+      <text class="node-column" x="44" y="380"><title>analytics.timeseries</title>MATERIALIZED VIEW</text>
+    </g>
+    <g class="node materialized_view" aria-label="analytics.timeseries_features; MATERIALIZED VIEW">
+      <title>analytics.timeseries_features (MATERIALIZED VIEW)</title>
+      <rect x="32" y="412" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="44" y="432">
+        <tspan x="44" y="432">analytics.timeseries_features</tspan>
+      </text>
+      <text class="node-type" x="44" y="448">MATERIALIZED VIEW</text>
+      <line class="node-divider" x1="32" y1="454" x2="322" y2="454" />
+      <text class="node-column" x="44" y="472"><title>analytics.timeseries_features</title>MATERIALIZED VIEW</text>
+    </g>
+    <g class="node view" aria-label="analytics.timeseries_history_warmup; VIEW">
+      <title>analytics.timeseries_history_warmup (VIEW)</title>
+      <rect x="32" y="504" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="44" y="524">
+        <tspan x="44" y="524">analytics.timeseries_history_warmup</tspan>
+      </text>
+      <text class="node-type" x="44" y="540">VIEW</text>
+      <line class="node-divider" x1="32" y1="546" x2="322" y2="546" />
+      <text class="node-column" x="44" y="564"><title>analytics.timeseries_history_warmup</title>VIEW</text>
+    </g>
+    <g class="node materialized_view" aria-label="entsoe.day_ahead_load_processed; MATERIALIZED VIEW">
+      <title>entsoe.day_ahead_load_processed (MATERIALIZED VIEW)</title>
+      <rect x="378" y="228" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="390" y="248">
+        <tspan x="390" y="248">entsoe.day_ahead_load_processed</tspan>
+      </text>
+      <text class="node-type" x="390" y="264">MATERIALIZED VIEW</text>
+      <line class="node-divider" x1="378" y1="270" x2="668" y2="270" />
+      <text class="node-column" x="390" y="288"><title>entsoe.day_ahead_load_processed</title>MATERIALIZED VIEW</text>
+    </g>
+    <g class="node materialized_view" aria-label="entsoe.day_ahead_prices_15min; MATERIALIZED VIEW">
+      <title>entsoe.day_ahead_prices_15min (MATERIALIZED VIEW)</title>
+      <rect x="378" y="320" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="390" y="340">
+        <tspan x="390" y="340">entsoe.day_ahead_prices_15min</tspan>
+      </text>
+      <text class="node-type" x="390" y="356">MATERIALIZED VIEW</text>
+      <line class="node-divider" x1="378" y1="362" x2="668" y2="362" />
+      <text class="node-column" x="390" y="380"><title>entsoe.day_ahead_prices_15min</title>MATERIALIZED VIEW</text>
+    </g>
+    <g class="node materialized_view" aria-label="entsoe.unavailability_timeseries; MATERIALIZED VIEW">
+      <title>entsoe.unavailability_timeseries (MATERIALIZED VIEW)</title>
+      <rect x="378" y="412" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="390" y="432">
+        <tspan x="390" y="432">entsoe.unavailability_timeseries</tspan>
+      </text>
+      <text class="node-type" x="390" y="448">MATERIALIZED VIEW</text>
+      <line class="node-divider" x1="378" y1="454" x2="668" y2="454" />
+      <text class="node-column" x="390" y="472"><title>entsoe.unavailability_timeseries</title>MATERIALIZED VIEW</text>
+    </g>
+    <g class="node materialized_view" aria-label="entsoe.unavailability_timeseries_cleaned; MATERIALIZED VIEW">
+      <title>entsoe.unavailability_timeseries_cleaned (MATERIALIZED VIEW)</title>
+      <rect x="378" y="504" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="390" y="524">
+        <tspan x="390" y="524">entsoe.unavailability_timeseries_cleaned</tspan>
+      </text>
+      <text class="node-type" x="390" y="540">MATERIALIZED VIEW</text>
+      <line class="node-divider" x1="378" y1="546" x2="668" y2="546" />
+      <text class="node-column" x="390" y="564"><title>entsoe.unavailability_timeseries_cleaned</title>MATERIALIZED VIEW</text>
+    </g>
+    <g class="node table" aria-label="entsoe.actual_generation; TABLE">
+      <title>entsoe.actual_generation (TABLE)</title>
+      <rect x="378" y="596" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="390" y="616">
+        <tspan x="390" y="616">entsoe.actual_generation</tspan>
+      </text>
+      <text class="node-type" x="390" y="632">TABLE</text>
+      <line class="node-divider" x1="378" y1="638" x2="668" y2="638" />
+      <text class="node-column" x="390" y="656"><title>PK timestamp: timestamp with time zone</title>PK timestamp: timestamp with time zone</text>
+    </g>
+    <g class="node table" aria-label="entsoe.allocated_eic_codes; TABLE">
+      <title>entsoe.allocated_eic_codes (TABLE)</title>
+      <rect x="378" y="688" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="390" y="708">
+        <tspan x="390" y="708">entsoe.allocated_eic_codes</tspan>
+      </text>
+      <text class="node-type" x="390" y="724">TABLE</text>
+      <line class="node-divider" x1="378" y1="730" x2="668" y2="730" />
+      <text class="node-column" x="390" y="748"><title>PK mRID: character varying(50)</title>PK mRID: character varying(50)</text>
+    </g>
+    <g class="node table" aria-label="entsoe.day_ahead_load_forecast_dedicated_renewables; TABLE">
+      <title>entsoe.day_ahead_load_forecast_dedicated_renewables (TABLE)</title>
+      <rect x="378" y="780" width="290" height="89" rx="6" ry="6" />
+      <text class="node-title" x="390" y="800">
+        <tspan x="390" y="800">entsoe.day_ahead_load_forecast_dedicated_</tspan>
+        <tspan x="390" y="815">renewables</tspan>
+      </text>
+      <text class="node-type" x="390" y="831">TABLE</text>
+      <line class="node-divider" x1="378" y1="837" x2="668" y2="837" />
+      <text class="node-column" x="390" y="855"><title>PK timestamp: timestamp with time zone</title>PK timestamp: timestamp with time zone</text>
+    </g>
+    <g class="node table" aria-label="entsoe.day_ahead_prices; TABLE">
+      <title>entsoe.day_ahead_prices (TABLE)</title>
+      <rect x="378" y="887" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="390" y="907">
+        <tspan x="390" y="907">entsoe.day_ahead_prices</tspan>
+      </text>
+      <text class="node-type" x="390" y="923">TABLE</text>
+      <line class="node-divider" x1="378" y1="929" x2="668" y2="929" />
+      <text class="node-column" x="390" y="947"><title>PK timestamp: timestamp with time zone</title>PK timestamp: timestamp with time zone</text>
+    </g>
+    <g class="node table" aria-label="entsoe.unavailability_metadata; TABLE">
+      <title>entsoe.unavailability_metadata (TABLE)</title>
+      <rect x="378" y="979" width="290" height="92" rx="6" ry="6" />
+      <text class="node-title" x="390" y="999">
+        <tspan x="390" y="999">entsoe.unavailability_metadata</tspan>
+      </text>
+      <text class="node-type" x="390" y="1015">TABLE</text>
+      <line class="node-divider" x1="378" y1="1021" x2="668" y2="1021" />
+      <text class="node-column" x="390" y="1039"><title>PK m_rid: character varying(50)</title>PK m_rid: character varying(50)</text>
+      <text class="node-column" x="390" y="1057"><title>PK revision_number: integer</title>PK revision_number: integer</text>
+    </g>
+    <g class="node table" aria-label="entsoe.unavailability_periods; TABLE">
+      <title>entsoe.unavailability_periods (TABLE)</title>
+      <rect x="378" y="1089" width="290" height="128" rx="6" ry="6" />
+      <text class="node-title" x="390" y="1109">
+        <tspan x="390" y="1109">entsoe.unavailability_periods</tspan>
+      </text>
+      <text class="node-type" x="390" y="1125">TABLE</text>
+      <line class="node-divider" x1="378" y1="1131" x2="668" y2="1131" />
+      <text class="node-column" x="390" y="1149"><title>PK m_rid: character varying(50)</title>PK m_rid: character varying(50)</text>
+      <text class="node-column" x="390" y="1167"><title>PK revision_number: integer</title>PK revision_number: integer</text>
+      <text class="node-column" x="390" y="1185"><title>PK period_start: timestamp with time zone</title>PK period_start: timestamp with time zone</text>
+      <text class="node-column" x="390" y="1203"><title>PK period_end: timestamp with time zone</title>PK period_end: timestamp with time zone</text>
+    </g>
+    <g class="node table" aria-label="entsoe.week_ahead_load_forecast; TABLE">
+      <title>entsoe.week_ahead_load_forecast (TABLE)</title>
+      <rect x="378" y="1235" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="390" y="1255">
+        <tspan x="390" y="1255">entsoe.week_ahead_load_forecast</tspan>
+      </text>
+      <text class="node-type" x="390" y="1271">TABLE</text>
+      <line class="node-divider" x1="378" y1="1277" x2="668" y2="1277" />
+      <text class="node-column" x="390" y="1295"><title>PK timestamp: timestamp with time zone</title>PK timestamp: timestamp with time zone</text>
+    </g>
+    <g class="node view" aria-label="entsoe.outage_power_plants; VIEW">
+      <title>entsoe.outage_power_plants (VIEW)</title>
+      <rect x="378" y="1327" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="390" y="1347">
+        <tspan x="390" y="1347">entsoe.outage_power_plants</tspan>
+      </text>
+      <text class="node-type" x="390" y="1363">VIEW</text>
+      <line class="node-divider" x1="378" y1="1369" x2="668" y2="1369" />
+      <text class="node-column" x="390" y="1387"><title>entsoe.outage_power_plants</title>VIEW</text>
+    </g>
+    <g class="node view" aria-label="entsoe.psr_type_outage_power_plants; VIEW">
+      <title>entsoe.psr_type_outage_power_plants (VIEW)</title>
+      <rect x="378" y="1419" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="390" y="1439">
+        <tspan x="390" y="1439">entsoe.psr_type_outage_power_plants</tspan>
+      </text>
+      <text class="node-type" x="390" y="1455">VIEW</text>
+      <line class="node-divider" x1="378" y1="1461" x2="668" y2="1461" />
+      <text class="node-column" x="390" y="1479"><title>entsoe.psr_type_outage_power_plants</title>VIEW</text>
+    </g>
+    <g class="node view" aria-label="entsoe.unavailability; VIEW">
+      <title>entsoe.unavailability (VIEW)</title>
+      <rect x="378" y="1511" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="390" y="1531">
+        <tspan x="390" y="1531">entsoe.unavailability</tspan>
+      </text>
+      <text class="node-type" x="390" y="1547">VIEW</text>
+      <line class="node-divider" x1="378" y1="1553" x2="668" y2="1553" />
+      <text class="node-column" x="390" y="1571"><title>entsoe.unavailability</title>VIEW</text>
+    </g>
+    <g class="node view" aria-label="entsoe.unavailability_latest; VIEW">
+      <title>entsoe.unavailability_latest (VIEW)</title>
+      <rect x="378" y="1603" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="390" y="1623">
+        <tspan x="390" y="1623">entsoe.unavailability_latest</tspan>
+      </text>
+      <text class="node-type" x="390" y="1639">VIEW</text>
+      <line class="node-divider" x1="378" y1="1645" x2="668" y2="1645" />
+      <text class="node-column" x="390" y="1663"><title>entsoe.unavailability_latest</title>VIEW</text>
+    </g>
+    <g class="node view" aria-label="entsoe.unplanned_outage_power_plants; VIEW">
+      <title>entsoe.unplanned_outage_power_plants (VIEW)</title>
+      <rect x="378" y="1695" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="390" y="1715">
+        <tspan x="390" y="1715">entsoe.unplanned_outage_power_plants</tspan>
+      </text>
+      <text class="node-type" x="390" y="1731">VIEW</text>
+      <line class="node-divider" x1="378" y1="1737" x2="668" y2="1737" />
+      <text class="node-column" x="390" y="1755"><title>entsoe.unplanned_outage_power_plants</title>VIEW</text>
+    </g>
+    <g class="node materialized_view" aria-label="geo.evaluable_power_plant_gauge_station_matches; MATERIALIZED VIEW">
+      <title>geo.evaluable_power_plant_gauge_station_matches (MATERIALIZED VIEW)</title>
+      <rect x="724" y="228" width="290" height="89" rx="6" ry="6" />
+      <text class="node-title" x="736" y="248">
+        <tspan x="736" y="248">geo.evaluable_power_plant_gauge_station_</tspan>
+        <tspan x="736" y="263">matches</tspan>
+      </text>
+      <text class="node-type" x="736" y="279">MATERIALIZED VIEW</text>
+      <line class="node-divider" x1="724" y1="285" x2="1014" y2="285" />
+      <text class="node-column" x="736" y="303"><title>geo.evaluable_power_plant_gauge_station_matches</title>MATERIALIZED VIEW</text>
+    </g>
+    <g class="node materialized_view" aria-label="geo.power_plant_gauge_station_matches; MATERIALIZED VIEW">
+      <title>geo.power_plant_gauge_station_matches (MATERIALIZED VIEW)</title>
+      <rect x="724" y="335" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="736" y="355">
+        <tspan x="736" y="355">geo.power_plant_gauge_station_matches</tspan>
+      </text>
+      <text class="node-type" x="736" y="371">MATERIALIZED VIEW</text>
+      <line class="node-divider" x1="724" y1="377" x2="1014" y2="377" />
+      <text class="node-column" x="736" y="395"><title>geo.power_plant_gauge_station_matches</title>MATERIALIZED VIEW</text>
+    </g>
+    <g class="node table" aria-label="geo.manual_power_plant_location_matches; TABLE">
+      <title>geo.manual_power_plant_location_matches (TABLE)</title>
+      <rect x="724" y="427" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="736" y="447">
+        <tspan x="736" y="447">geo.manual_power_plant_location_matches</tspan>
+      </text>
+      <text class="node-type" x="736" y="463">TABLE</text>
+      <line class="node-divider" x1="724" y1="469" x2="1014" y2="469" />
+      <text class="node-column" x="736" y="487"><title>PK Resource EIC: text</title>PK Resource EIC: text</text>
+    </g>
+    <g class="node table" aria-label="geo.mastr_name_matches; TABLE">
+      <title>geo.mastr_name_matches (TABLE)</title>
+      <rect x="724" y="519" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="736" y="539">
+        <tspan x="736" y="539">geo.mastr_name_matches</tspan>
+      </text>
+      <text class="node-type" x="736" y="555">TABLE</text>
+      <line class="node-divider" x1="724" y1="561" x2="1014" y2="561" />
+      <text class="node-column" x="736" y="579"><title>PK entsoe_mrid: text</title>PK entsoe_mrid: text</text>
+    </g>
+    <g class="node table" aria-label="geo.mastr_units; TABLE">
+      <title>geo.mastr_units (TABLE)</title>
+      <rect x="724" y="611" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="736" y="631">
+        <tspan x="736" y="631">geo.mastr_units</tspan>
+      </text>
+      <text class="node-type" x="736" y="647">TABLE</text>
+      <line class="node-divider" x1="724" y1="653" x2="1014" y2="653" />
+      <text class="node-column" x="736" y="671"><title>PK MaStR-Nr. der Einheit: text</title>PK MaStR-Nr. der Einheit: text</text>
+    </g>
+    <g class="node table" aria-label="geo.opsd_conventional_power_plants_de; TABLE">
+      <title>geo.opsd_conventional_power_plants_de (TABLE)</title>
+      <rect x="724" y="703" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="736" y="723">
+        <tspan x="736" y="723">geo.opsd_conventional_power_plants_de</tspan>
+      </text>
+      <text class="node-type" x="736" y="739">TABLE</text>
+      <line class="node-divider" x1="724" y1="745" x2="1014" y2="745" />
+      <text class="node-column" x="736" y="763"><title>geo.opsd_conventional_power_plants_de</title>TABLE</text>
+    </g>
+    <g class="node table" aria-label="geo.resource_location_reviews; TABLE">
+      <title>geo.resource_location_reviews (TABLE)</title>
+      <rect x="724" y="795" width="290" height="110" rx="6" ry="6" />
+      <text class="node-title" x="736" y="815">
+        <tspan x="736" y="815">geo.resource_location_reviews</tspan>
+      </text>
+      <text class="node-type" x="736" y="831">TABLE</text>
+      <line class="node-divider" x1="724" y1="837" x2="1014" y2="837" />
+      <text class="node-column" x="736" y="855"><title>PK resource_eic: text</title>PK resource_eic: text</text>
+      <text class="node-column" x="736" y="873"><title>PK reviewed_source: text</title>PK reviewed_source: text</text>
+      <text class="node-column" x="736" y="891"><title>PK reviewed_at: timestamp with time zone</title>PK reviewed_at: timestamp with time zone</text>
+    </g>
+    <g class="node view" aria-label="geo.resource_location_candidates; VIEW">
+      <title>geo.resource_location_candidates (VIEW)</title>
+      <rect x="724" y="923" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="736" y="943">
+        <tspan x="736" y="943">geo.resource_location_candidates</tspan>
+      </text>
+      <text class="node-type" x="736" y="959">VIEW</text>
+      <line class="node-divider" x1="724" y1="965" x2="1014" y2="965" />
+      <text class="node-column" x="736" y="983"><title>geo.resource_location_candidates</title>VIEW</text>
+    </g>
+    <g class="node view" aria-label="geo.resource_location_resolutions; VIEW">
+      <title>geo.resource_location_resolutions (VIEW)</title>
+      <rect x="724" y="1015" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="736" y="1035">
+        <tspan x="736" y="1035">geo.resource_location_resolutions</tspan>
+      </text>
+      <text class="node-type" x="736" y="1051">VIEW</text>
+      <line class="node-divider" x1="724" y1="1057" x2="1014" y2="1057" />
+      <text class="node-column" x="736" y="1075"><title>geo.resource_location_resolutions</title>VIEW</text>
+    </g>
+    <g class="node view" aria-label="geo.resource_locations; VIEW">
+      <title>geo.resource_locations (VIEW)</title>
+      <rect x="724" y="1107" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="736" y="1127">
+        <tspan x="736" y="1127">geo.resource_locations</tspan>
+      </text>
+      <text class="node-type" x="736" y="1143">VIEW</text>
+      <line class="node-divider" x1="724" y1="1149" x2="1014" y2="1149" />
+      <text class="node-column" x="736" y="1167"><title>geo.resource_locations</title>VIEW</text>
+    </g>
+    <g class="node table" aria-label="market.rebap_imbalance_prices; TABLE">
+      <title>market.rebap_imbalance_prices (TABLE)</title>
+      <rect x="1070" y="228" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="1082" y="248">
+        <tspan x="1082" y="248">market.rebap_imbalance_prices</tspan>
+      </text>
+      <text class="node-type" x="1082" y="264">TABLE</text>
+      <line class="node-divider" x1="1070" y1="270" x2="1360" y2="270" />
+      <text class="node-column" x="1082" y="288"><title>PK timestamp: timestamp with time zone</title>PK timestamp: timestamp with time zone</text>
+    </g>
+    <g class="node view" aria-label="ml.known_at_t; VIEW">
+      <title>ml.known_at_t (VIEW)</title>
+      <rect x="1416" y="228" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="1428" y="248">
+        <tspan x="1428" y="248">ml.known_at_t</tspan>
+      </text>
+      <text class="node-type" x="1428" y="264">VIEW</text>
+      <line class="node-divider" x1="1416" y1="270" x2="1706" y2="270" />
+      <text class="node-column" x="1428" y="288"><title>ml.known_at_t</title>VIEW</text>
+    </g>
+    <g class="node view" aria-label="ml.known_at_t_smard; VIEW">
+      <title>ml.known_at_t_smard (VIEW)</title>
+      <rect x="1416" y="320" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="1428" y="340">
+        <tspan x="1428" y="340">ml.known_at_t_smard</tspan>
+      </text>
+      <text class="node-type" x="1428" y="356">VIEW</text>
+      <line class="node-divider" x1="1416" y1="362" x2="1706" y2="362" />
+      <text class="node-column" x="1428" y="380"><title>ml.known_at_t_smard</title>VIEW</text>
+    </g>
+    <g class="node view" aria-label="ml.known_futures; VIEW">
+      <title>ml.known_futures (VIEW)</title>
+      <rect x="1416" y="412" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="1428" y="432">
+        <tspan x="1428" y="432">ml.known_futures</tspan>
+      </text>
+      <text class="node-type" x="1428" y="448">VIEW</text>
+      <line class="node-divider" x1="1416" y1="454" x2="1706" y2="454" />
+      <text class="node-column" x="1428" y="472"><title>ml.known_futures</title>VIEW</text>
+    </g>
+    <g class="node view" aria-label="ml.known_futures_smard; VIEW">
+      <title>ml.known_futures_smard (VIEW)</title>
+      <rect x="1416" y="504" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="1428" y="524">
+        <tspan x="1428" y="524">ml.known_futures_smard</tspan>
+      </text>
+      <text class="node-type" x="1428" y="540">VIEW</text>
+      <line class="node-divider" x1="1416" y1="546" x2="1706" y2="546" />
+      <text class="node-column" x="1428" y="564"><title>ml.known_futures_smard</title>VIEW</text>
+    </g>
+    <g class="node materialized_view" aria-label="open_meteo.forecast_error; MATERIALIZED VIEW">
+      <title>open_meteo.forecast_error (MATERIALIZED VIEW)</title>
+      <rect x="1762" y="228" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="1774" y="248">
+        <tspan x="1774" y="248">open_meteo.forecast_error</tspan>
+      </text>
+      <text class="node-type" x="1774" y="264">MATERIALIZED VIEW</text>
+      <line class="node-divider" x1="1762" y1="270" x2="2052" y2="270" />
+      <text class="node-column" x="1774" y="288"><title>open_meteo.forecast_error</title>MATERIALIZED VIEW</text>
+    </g>
+    <g class="node materialized_view" aria-label="open_meteo.forecast_error_features; MATERIALIZED VIEW">
+      <title>open_meteo.forecast_error_features (MATERIALIZED VIEW)</title>
+      <rect x="1762" y="320" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="1774" y="340">
+        <tspan x="1774" y="340">open_meteo.forecast_error_features</tspan>
+      </text>
+      <text class="node-type" x="1774" y="356">MATERIALIZED VIEW</text>
+      <line class="node-divider" x1="1762" y1="362" x2="2052" y2="362" />
+      <text class="node-column" x="1774" y="380"><title>open_meteo.forecast_error_features</title>MATERIALIZED VIEW</text>
+    </g>
+    <g class="node materialized_view" aria-label="open_meteo.historical_rows_without_forecast; MATERIALIZED VIEW">
+      <title>open_meteo.historical_rows_without_forecast (MATERIALIZED VIEW)</title>
+      <rect x="1762" y="412" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="1774" y="432">
+        <tspan x="1774" y="432">open_meteo.historical_rows_without_forecast</tspan>
+      </text>
+      <text class="node-type" x="1774" y="448">MATERIALIZED VIEW</text>
+      <line class="node-divider" x1="1762" y1="454" x2="2052" y2="454" />
+      <text class="node-column" x="1774" y="472"><title>open_meteo.historical_rows_without_forecast</title>MATERIALIZED VIEW</text>
+    </g>
+    <g class="node table" aria-label="open_meteo.forecast; TABLE">
+      <title>open_meteo.forecast (TABLE)</title>
+      <rect x="1762" y="504" width="290" height="92" rx="6" ry="6" />
+      <text class="node-title" x="1774" y="524">
+        <tspan x="1774" y="524">open_meteo.forecast</tspan>
+      </text>
+      <text class="node-type" x="1774" y="540">TABLE</text>
+      <line class="node-divider" x1="1762" y1="546" x2="2052" y2="546" />
+      <text class="node-column" x="1774" y="564"><title>PK resource_eic: character varying(50)</title>PK resource_eic: character varying(50)</text>
+      <text class="node-column" x="1774" y="582"><title>PK timestamp: timestamp with time zone</title>PK timestamp: timestamp with time zone</text>
+    </g>
+    <g class="node table" aria-label="open_meteo.historical_source_sync_state; TABLE">
+      <title>open_meteo.historical_source_sync_state (TABLE)</title>
+      <rect x="1762" y="614" width="290" height="92" rx="6" ry="6" />
+      <text class="node-title" x="1774" y="634">
+        <tspan x="1774" y="634">open_meteo.historical_source_sync_state</tspan>
+      </text>
+      <text class="node-type" x="1774" y="650">TABLE</text>
+      <line class="node-divider" x1="1762" y1="656" x2="2052" y2="656" />
+      <text class="node-column" x="1774" y="674"><title>PK source_relation: text</title>PK source_relation: text</text>
+      <text class="node-column" x="1774" y="692"><title>PK resource_eic: character varying(50)</title>PK resource_eic: character varying(50)</text>
+    </g>
+    <g class="node table" aria-label="open_meteo.historical_weather; TABLE">
+      <title>open_meteo.historical_weather (TABLE)</title>
+      <rect x="1762" y="724" width="290" height="92" rx="6" ry="6" />
+      <text class="node-title" x="1774" y="744">
+        <tspan x="1774" y="744">open_meteo.historical_weather</tspan>
+      </text>
+      <text class="node-type" x="1774" y="760">TABLE</text>
+      <line class="node-divider" x1="1762" y1="766" x2="2052" y2="766" />
+      <text class="node-column" x="1774" y="784"><title>PK resource_eic: character varying(50)</title>PK resource_eic: character varying(50)</text>
+      <text class="node-column" x="1774" y="802"><title>PK timestamp: timestamp with time zone</title>PK timestamp: timestamp with time zone</text>
+    </g>
+    <g class="node table" aria-label="open_meteo.historical_weather_forecast; TABLE">
+      <title>open_meteo.historical_weather_forecast (TABLE)</title>
+      <rect x="1762" y="834" width="290" height="92" rx="6" ry="6" />
+      <text class="node-title" x="1774" y="854">
+        <tspan x="1774" y="854">open_meteo.historical_weather_forecast</tspan>
+      </text>
+      <text class="node-type" x="1774" y="870">TABLE</text>
+      <line class="node-divider" x1="1762" y1="876" x2="2052" y2="876" />
+      <text class="node-column" x="1774" y="894"><title>PK resource_eic: character varying(50)</title>PK resource_eic: character varying(50)</text>
+      <text class="node-column" x="1774" y="912"><title>PK timestamp: timestamp with time zone</title>PK timestamp: timestamp with time zone</text>
+    </g>
+    <g class="node table" aria-label="open_meteo.historical_weather_forecast_synth; TABLE">
+      <title>open_meteo.historical_weather_forecast_synth (TABLE)</title>
+      <rect x="1762" y="944" width="290" height="92" rx="6" ry="6" />
+      <text class="node-title" x="1774" y="964">
+        <tspan x="1774" y="964">open_meteo.historical_weather_forecast_synth</tspan>
+      </text>
+      <text class="node-type" x="1774" y="980">TABLE</text>
+      <line class="node-divider" x1="1762" y1="986" x2="2052" y2="986" />
+      <text class="node-column" x="1774" y="1004"><title>PK resource_eic: character varying(50)</title>PK resource_eic: character varying(50)</text>
+      <text class="node-column" x="1774" y="1022"><title>PK timestamp: timestamp with time zone</title>PK timestamp: timestamp with time zone</text>
+    </g>
+    <g class="node materialized_view" aria-label="pegel_online.stations_with_sufficient_water_level_history_15min; MATERIALIZED VIEW">
+      <title>pegel_online.stations_with_sufficient_water_level_history_15min (MATERIALIZED VIEW)</title>
+      <rect x="2108" y="228" width="290" height="89" rx="6" ry="6" />
+      <text class="node-title" x="2120" y="248">
+        <tspan x="2120" y="248">pegel_online.stations_with_sufficient_water_</tspan>
+        <tspan x="2120" y="263">level_history_15min</tspan>
+      </text>
+      <text class="node-type" x="2120" y="279">MATERIALIZED VIEW</text>
+      <line class="node-divider" x1="2108" y1="285" x2="2398" y2="285" />
+      <text class="node-column" x="2120" y="303"><title>pegel_online.stations_with_sufficient_water_level_history_15min</title>MATERIALIZED VIEW</text>
+    </g>
+    <g class="node materialized_view" aria-label="pegel_online.water_level_history_15min; MATERIALIZED VIEW">
+      <title>pegel_online.water_level_history_15min (MATERIALIZED VIEW)</title>
+      <rect x="2108" y="335" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="2120" y="355">
+        <tspan x="2120" y="355">pegel_online.water_level_history_15min</tspan>
+      </text>
+      <text class="node-type" x="2120" y="371">MATERIALIZED VIEW</text>
+      <line class="node-divider" x1="2108" y1="377" x2="2398" y2="377" />
+      <text class="node-column" x="2120" y="395"><title>pegel_online.water_level_history_15min</title>MATERIALIZED VIEW</text>
+    </g>
+    <g class="node materialized_view" aria-label="pegel_online.water_level_history_interpolated_15_min; MATERIALIZED VIEW">
+      <title>pegel_online.water_level_history_interpolated_15_min (MATERIALIZED VIEW)</title>
+      <rect x="2108" y="427" width="290" height="89" rx="6" ry="6" />
+      <text class="node-title" x="2120" y="447">
+        <tspan x="2120" y="447">pegel_online.water_level_history_</tspan>
+        <tspan x="2120" y="462">interpolated_15_min</tspan>
+      </text>
+      <text class="node-type" x="2120" y="478">MATERIALIZED VIEW</text>
+      <line class="node-divider" x1="2108" y1="484" x2="2398" y2="484" />
+      <text class="node-column" x="2120" y="502"><title>pegel_online.water_level_history_interpolated_15_min</title>MATERIALIZED VIEW</text>
+    </g>
+    <g class="node materialized_view" aria-label="pegel_online.water_level_reference_stats_monthly; MATERIALIZED VIEW">
+      <title>pegel_online.water_level_reference_stats_monthly (MATERIALIZED VIEW)</title>
+      <rect x="2108" y="534" width="290" height="89" rx="6" ry="6" />
+      <text class="node-title" x="2120" y="554">
+        <tspan x="2120" y="554">pegel_online.water_level_reference_stats_</tspan>
+        <tspan x="2120" y="569">monthly</tspan>
+      </text>
+      <text class="node-type" x="2120" y="585">MATERIALIZED VIEW</text>
+      <line class="node-divider" x1="2108" y1="591" x2="2398" y2="591" />
+      <text class="node-column" x="2120" y="609"><title>pegel_online.water_level_reference_stats_monthly</title>MATERIALIZED VIEW</text>
+    </g>
+    <g class="node materialized_view" aria-label="pegel_online.water_level_reference_stats_overall; MATERIALIZED VIEW">
+      <title>pegel_online.water_level_reference_stats_overall (MATERIALIZED VIEW)</title>
+      <rect x="2108" y="641" width="290" height="89" rx="6" ry="6" />
+      <text class="node-title" x="2120" y="661">
+        <tspan x="2120" y="661">pegel_online.water_level_reference_stats_</tspan>
+        <tspan x="2120" y="676">overall</tspan>
+      </text>
+      <text class="node-type" x="2120" y="692">MATERIALIZED VIEW</text>
+      <line class="node-divider" x1="2108" y1="698" x2="2398" y2="698" />
+      <text class="node-column" x="2120" y="716"><title>pegel_online.water_level_reference_stats_overall</title>MATERIALIZED VIEW</text>
+    </g>
+    <g class="node table" aria-label="pegel_online.air_temperature_measurements; TABLE">
+      <title>pegel_online.air_temperature_measurements (TABLE)</title>
+      <rect x="2108" y="748" width="290" height="92" rx="6" ry="6" />
+      <text class="node-title" x="2120" y="768">
+        <tspan x="2120" y="768">pegel_online.air_temperature_measurements</tspan>
+      </text>
+      <text class="node-type" x="2120" y="784">TABLE</text>
+      <line class="node-divider" x1="2108" y1="790" x2="2398" y2="790" />
+      <text class="node-column" x="2120" y="808"><title>PK station_uuid: uuid</title>PK station_uuid: uuid</text>
+      <text class="node-column" x="2120" y="826"><title>PK timestamp: timestamp with time zone</title>PK timestamp: timestamp with time zone</text>
+    </g>
+    <g class="node table" aria-label="pegel_online.stations; TABLE">
+      <title>pegel_online.stations (TABLE)</title>
+      <rect x="2108" y="858" width="290" height="92" rx="6" ry="6" />
+      <text class="node-title" x="2120" y="878">
+        <tspan x="2120" y="878">pegel_online.stations</tspan>
+      </text>
+      <text class="node-type" x="2120" y="894">TABLE</text>
+      <line class="node-divider" x1="2108" y1="900" x2="2398" y2="900" />
+      <text class="node-column" x="2120" y="918"><title>PK uuid: uuid</title>PK uuid: uuid</text>
+      <text class="node-column" x="2120" y="936"><title>PK valid_from: timestamp with time zone</title>PK valid_from: timestamp with time zone</text>
+    </g>
+    <g class="node table" aria-label="pegel_online.water_level_history; TABLE">
+      <title>pegel_online.water_level_history (TABLE)</title>
+      <rect x="2108" y="968" width="290" height="92" rx="6" ry="6" />
+      <text class="node-title" x="2120" y="988">
+        <tspan x="2120" y="988">pegel_online.water_level_history</tspan>
+      </text>
+      <text class="node-type" x="2120" y="1004">TABLE</text>
+      <line class="node-divider" x1="2108" y1="1010" x2="2398" y2="1010" />
+      <text class="node-column" x="2120" y="1028"><title>PK timestamp: timestamp with time zone</title>PK timestamp: timestamp with time zone</text>
+      <text class="node-column" x="2120" y="1046"><title>PK pegel_nr: character varying(50)</title>PK pegel_nr: character varying(50)</text>
+    </g>
+    <g class="node table" aria-label="pegel_online.water_level_measurements; TABLE">
+      <title>pegel_online.water_level_measurements (TABLE)</title>
+      <rect x="2108" y="1078" width="290" height="92" rx="6" ry="6" />
+      <text class="node-title" x="2120" y="1098">
+        <tspan x="2120" y="1098">pegel_online.water_level_measurements</tspan>
+      </text>
+      <text class="node-type" x="2120" y="1114">TABLE</text>
+      <line class="node-divider" x1="2108" y1="1120" x2="2398" y2="1120" />
+      <text class="node-column" x="2120" y="1138"><title>PK station_uuid: uuid</title>PK station_uuid: uuid</text>
+      <text class="node-column" x="2120" y="1156"><title>PK timestamp: timestamp with time zone</title>PK timestamp: timestamp with time zone</text>
+    </g>
+    <g class="node table" aria-label="pegel_online.water_temperature_measurements; TABLE">
+      <title>pegel_online.water_temperature_measurements (TABLE)</title>
+      <rect x="2108" y="1188" width="290" height="92" rx="6" ry="6" />
+      <text class="node-title" x="2120" y="1208">
+        <tspan x="2120" y="1208">pegel_online.water_temperature_measurements</tspan>
+      </text>
+      <text class="node-type" x="2120" y="1224">TABLE</text>
+      <line class="node-divider" x1="2108" y1="1230" x2="2398" y2="1230" />
+      <text class="node-column" x="2120" y="1248"><title>PK station_uuid: uuid</title>PK station_uuid: uuid</text>
+      <text class="node-column" x="2120" y="1266"><title>PK timestamp: timestamp with time zone</title>PK timestamp: timestamp with time zone</text>
+    </g>
+    <g class="node view" aria-label="pegel_online.station_measurements; VIEW">
+      <title>pegel_online.station_measurements (VIEW)</title>
+      <rect x="2108" y="1298" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="2120" y="1318">
+        <tspan x="2120" y="1318">pegel_online.station_measurements</tspan>
+      </text>
+      <text class="node-type" x="2120" y="1334">VIEW</text>
+      <line class="node-divider" x1="2108" y1="1340" x2="2398" y2="1340" />
+      <text class="node-column" x="2120" y="1358"><title>pegel_online.station_measurements</title>VIEW</text>
+    </g>
+    <g class="node table" aria-label="ref.german_holidays; TABLE">
+      <title>ref.german_holidays (TABLE)</title>
+      <rect x="2454" y="228" width="290" height="110" rx="6" ry="6" />
+      <text class="node-title" x="2466" y="248">
+        <tspan x="2466" y="248">ref.german_holidays</tspan>
+      </text>
+      <text class="node-type" x="2466" y="264">TABLE</text>
+      <line class="node-divider" x1="2454" y1="270" x2="2744" y2="270" />
+      <text class="node-column" x="2466" y="288"><title>PK holiday_date: date</title>PK holiday_date: date</text>
+      <text class="node-column" x="2466" y="306"><title>PK holiday_name: text</title>PK holiday_name: text</text>
+      <text class="node-column" x="2466" y="324"><title>PK state_code: character varying(2)</title>PK state_code: character varying(2)</text>
+    </g>
+    <g class="node materialized_view" aria-label="smard.power_plant_blocks; MATERIALIZED VIEW">
+      <title>smard.power_plant_blocks (MATERIALIZED VIEW)</title>
+      <rect x="2800" y="228" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="2812" y="248">
+        <tspan x="2812" y="248">smard.power_plant_blocks</tspan>
+      </text>
+      <text class="node-type" x="2812" y="264">MATERIALIZED VIEW</text>
+      <line class="node-divider" x1="2800" y1="270" x2="3090" y2="270" />
+      <text class="node-column" x="2812" y="288"><title>smard.power_plant_blocks</title>MATERIALIZED VIEW</text>
+    </g>
+    <g class="node table" aria-label="smard.power_plant_generation; TABLE">
+      <title>smard.power_plant_generation (TABLE)</title>
+      <rect x="2800" y="320" width="290" height="110" rx="6" ry="6" />
+      <text class="node-title" x="2812" y="340">
+        <tspan x="2812" y="340">smard.power_plant_generation</tspan>
+      </text>
+      <text class="node-type" x="2812" y="356">TABLE</text>
+      <line class="node-divider" x1="2800" y1="362" x2="3090" y2="362" />
+      <text class="node-column" x="2812" y="380"><title>PK Timestamp: timestamp with time zone</title>PK Timestamp: timestamp with time zone</text>
+      <text class="node-column" x="2812" y="398"><title>PK Kraftwerk: text</title>PK Kraftwerk: text</text>
+      <text class="node-column" x="2812" y="416"><title>PK Block: text</title>PK Block: text</text>
+    </g>
+    <g class="node table" aria-label="smard.power_plant_name_match_reviews; TABLE">
+      <title>smard.power_plant_name_match_reviews (TABLE)</title>
+      <rect x="2800" y="448" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="2812" y="468">
+        <tspan x="2812" y="468">smard.power_plant_name_match_reviews</tspan>
+      </text>
+      <text class="node-type" x="2812" y="484">TABLE</text>
+      <line class="node-divider" x1="2800" y1="490" x2="3090" y2="490" />
+      <text class="node-column" x="2812" y="508"><title>PK geo_resource_eic: text</title>PK geo_resource_eic: text</text>
+    </g>
+    <g class="node table" aria-label="smard.power_plant_name_matches; TABLE">
+      <title>smard.power_plant_name_matches (TABLE)</title>
+      <rect x="2800" y="540" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="2812" y="560">
+        <tspan x="2812" y="560">smard.power_plant_name_matches</tspan>
+      </text>
+      <text class="node-type" x="2812" y="576">TABLE</text>
+      <line class="node-divider" x1="2800" y1="582" x2="3090" y2="582" />
+      <text class="node-column" x="2812" y="600"><title>PK geo_resource_eic: text</title>PK geo_resource_eic: text</text>
+    </g>
+    <g class="node view" aria-label="smard.accepted_power_plant_name_matches; VIEW">
+      <title>smard.accepted_power_plant_name_matches (VIEW)</title>
+      <rect x="2800" y="632" width="290" height="74" rx="6" ry="6" />
+      <text class="node-title" x="2812" y="652">
+        <tspan x="2812" y="652">smard.accepted_power_plant_name_matches</tspan>
+      </text>
+      <text class="node-type" x="2812" y="668">VIEW</text>
+      <line class="node-divider" x1="2800" y1="674" x2="3090" y2="674" />
+      <text class="node-column" x="2812" y="692"><title>smard.accepted_power_plant_name_matches</title>VIEW</text>
+    </g>
+    <path class="edge dependency" d="M 2398.0 794.0 L 2412.0 794.0 L 2412.0 1335.0 L 2398.0 1335.0" marker-end="url(#arrow-dependency)"><title>uses: pegel_online.air_temperature_measurements -&gt; pegel_online.station_measurements</title></path>
+    <path class="edge dependency" d="M 2398.0 904.0 L 2419.0 904.0 L 2419.0 1335.0 L 2398.0 1335.0" marker-end="url(#arrow-dependency)"><title>uses: pegel_online.stations -&gt; pegel_online.station_measurements</title></path>
+    <path class="edge dependency" d="M 2398.0 1124.0 L 2426.0 1124.0 L 2426.0 1335.0 L 2398.0 1335.0" marker-end="url(#arrow-dependency)"><title>uses: pegel_online.water_level_measurements -&gt; pegel_online.station_measurements</title></path>
+    <path class="edge dependency" d="M 2398.0 1234.0 L 2433.0 1234.0 L 2433.0 1335.0 L 2398.0 1335.0" marker-end="url(#arrow-dependency)"><title>uses: pegel_online.water_temperature_measurements -&gt; pegel_online.station_measurements</title></path>
+    <path class="edge dependency" d="M 668.0 1025.0 L 710.0 1025.0 L 710.0 1732.0 L 668.0 1732.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.unavailability_metadata -&gt; entsoe.unplanned_outage_power_plants</title></path>
+    <path class="edge dependency" d="M 3090.0 375.0 L 3126.0 375.0 L 3126.0 265.0 L 3090.0 265.0" marker-end="url(#arrow-dependency)"><title>uses: smard.power_plant_generation -&gt; smard.power_plant_blocks</title></path>
+    <path class="edge dependency" d="M 2398.0 1014.0 L 2454.0 1014.0 L 2454.0 372.0 L 2398.0 372.0" marker-end="url(#arrow-dependency)"><title>uses: pegel_online.water_level_history -&gt; pegel_online.water_level_history_15min</title></path>
+    <path class="edge dependency" d="M 2398.0 372.0 L 2461.0 372.0 L 2461.0 471.5 L 2398.0 471.5" marker-end="url(#arrow-dependency)"><title>uses: pegel_online.water_level_history_15min -&gt; pegel_online.water_level_history_interpolated_15_min</title></path>
+    <path class="edge dependency" d="M 2398.0 1014.0 L 2412.0 1014.0 L 2412.0 272.5 L 2398.0 272.5" marker-end="url(#arrow-dependency)"><title>uses: pegel_online.water_level_history -&gt; pegel_online.stations_with_sufficient_water_level_history_15min</title></path>
+    <path class="edge dependency" d="M 2398.0 904.0 L 2419.0 904.0 L 2419.0 272.5 L 2398.0 272.5" marker-end="url(#arrow-dependency)"><title>uses: pegel_online.stations -&gt; pegel_online.stations_with_sufficient_water_level_history_15min</title></path>
+    <path class="edge dependency" d="M 2398.0 372.0 L 2426.0 372.0 L 2426.0 272.5 L 2398.0 272.5" marker-end="url(#arrow-dependency)"><title>uses: pegel_online.water_level_history_15min -&gt; pegel_online.stations_with_sufficient_water_level_history_15min</title></path>
+    <path class="edge dependency" d="M 668.0 1025.0 L 703.0 1025.0 L 703.0 1364.0 L 668.0 1364.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.unavailability_metadata -&gt; entsoe.outage_power_plants</title></path>
+    <path class="edge dependency" d="M 668.0 1025.0 L 710.0 1025.0 L 710.0 1456.0 L 668.0 1456.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.unavailability_metadata -&gt; entsoe.psr_type_outage_power_plants</title></path>
+    <path class="edge dependency" d="M 2052.0 770.0 L 2101.0 770.0 L 2101.0 265.0 L 2052.0 265.0" marker-end="url(#arrow-dependency)"><title>uses: open_meteo.historical_weather -&gt; open_meteo.forecast_error</title></path>
+    <path class="edge dependency" d="M 2052.0 880.0 L 2108.0 880.0 L 2108.0 265.0 L 2052.0 265.0" marker-end="url(#arrow-dependency)"><title>uses: open_meteo.historical_weather_forecast -&gt; open_meteo.forecast_error</title></path>
+    <path class="edge dependency" d="M 2052.0 265.0 L 2115.0 265.0 L 2115.0 357.0 L 2052.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: open_meteo.forecast_error -&gt; open_meteo.forecast_error_features</title></path>
+    <path class="edge dependency" d="M 2052.0 770.0 L 2066.0 770.0 L 2066.0 449.0 L 2052.0 449.0" marker-end="url(#arrow-dependency)"><title>uses: open_meteo.historical_weather -&gt; open_meteo.historical_rows_without_forecast</title></path>
+    <path class="edge dependency" d="M 2052.0 880.0 L 2073.0 880.0 L 2073.0 449.0 L 2052.0 449.0" marker-end="url(#arrow-dependency)"><title>uses: open_meteo.historical_weather_forecast -&gt; open_meteo.historical_rows_without_forecast</title></path>
+    <path class="edge dependency" d="M 668.0 824.5 L 696.0 824.5 L 696.0 265.0 L 668.0 265.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.day_ahead_load_forecast_dedicated_renewables -&gt; entsoe.day_ahead_load_processed</title></path>
+    <path class="edge dependency" d="M 668.0 924.0 L 703.0 924.0 L 703.0 357.0 L 668.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.day_ahead_prices -&gt; entsoe.day_ahead_prices_15min</title></path>
+    <path class="edge dependency" d="M 3090.0 577.0 L 3126.0 577.0 L 3126.0 669.0 L 3090.0 669.0" marker-end="url(#arrow-dependency)"><title>uses: smard.power_plant_name_matches -&gt; smard.accepted_power_plant_name_matches</title></path>
+    <path class="edge dependency" d="M 3090.0 485.0 L 3126.0 485.0 L 3126.0 669.0 L 3090.0 669.0" marker-end="url(#arrow-dependency)"><title>uses: smard.power_plant_name_match_reviews -&gt; smard.accepted_power_plant_name_matches</title></path>
+    <path class="edge dependency" d="M 1014.0 556.0 L 1070.0 556.0 L 1070.0 960.0 L 1014.0 960.0" marker-end="url(#arrow-dependency)"><title>uses: geo.mastr_name_matches -&gt; geo.resource_location_candidates</title></path>
+    <path class="edge dependency" d="M 1014.0 648.0 L 1077.0 648.0 L 1077.0 960.0 L 1014.0 960.0" marker-end="url(#arrow-dependency)"><title>uses: geo.mastr_units -&gt; geo.resource_location_candidates</title></path>
+    <path class="edge dependency" d="M 668.0 1732.0 L 682.0 1732.0 L 682.0 960.0 L 724.0 960.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.unplanned_outage_power_plants -&gt; geo.resource_location_candidates</title></path>
+    <path class="edge dependency" d="M 1014.0 740.0 L 1035.0 740.0 L 1035.0 960.0 L 1014.0 960.0" marker-end="url(#arrow-dependency)"><title>uses: geo.opsd_conventional_power_plants_de -&gt; geo.resource_location_candidates</title></path>
+    <path class="edge dependency" d="M 1014.0 464.0 L 1042.0 464.0 L 1042.0 960.0 L 1014.0 960.0" marker-end="url(#arrow-dependency)"><title>uses: geo.manual_power_plant_location_matches -&gt; geo.resource_location_candidates</title></path>
+    <path class="edge dependency" d="M 1014.0 850.0 L 1049.0 850.0 L 1049.0 1052.0 L 1014.0 1052.0" marker-end="url(#arrow-dependency)"><title>uses: geo.resource_location_reviews -&gt; geo.resource_location_resolutions</title></path>
+    <path class="edge dependency" d="M 1014.0 960.0 L 1056.0 960.0 L 1056.0 1052.0 L 1014.0 1052.0" marker-end="url(#arrow-dependency)"><title>uses: geo.resource_location_candidates -&gt; geo.resource_location_resolutions</title></path>
+    <path class="edge dependency" d="M 668.0 1025.0 L 717.0 1025.0 L 717.0 1144.0 L 724.0 1144.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.unavailability_metadata -&gt; geo.resource_locations</title></path>
+    <path class="edge dependency" d="M 668.0 1732.0 L 717.0 1732.0 L 717.0 1144.0 L 724.0 1144.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.unplanned_outage_power_plants -&gt; geo.resource_locations</title></path>
+    <path class="edge dependency" d="M 1014.0 740.0 L 1077.0 740.0 L 1077.0 1144.0 L 1014.0 1144.0" marker-end="url(#arrow-dependency)"><title>uses: geo.opsd_conventional_power_plants_de -&gt; geo.resource_locations</title></path>
+    <path class="edge dependency" d="M 1014.0 1052.0 L 1028.0 1052.0 L 1028.0 1144.0 L 1014.0 1144.0" marker-end="url(#arrow-dependency)"><title>uses: geo.resource_location_resolutions -&gt; geo.resource_locations</title></path>
+    <path class="edge dependency" d="M 1014.0 556.0 L 1035.0 556.0 L 1035.0 372.0 L 1014.0 372.0" marker-end="url(#arrow-dependency)"><title>uses: geo.mastr_name_matches -&gt; geo.power_plant_gauge_station_matches</title></path>
+    <path class="edge dependency" d="M 1014.0 648.0 L 1042.0 648.0 L 1042.0 372.0 L 1014.0 372.0" marker-end="url(#arrow-dependency)"><title>uses: geo.mastr_units -&gt; geo.power_plant_gauge_station_matches</title></path>
+    <path class="edge dependency" d="M 1014.0 740.0 L 1049.0 740.0 L 1049.0 372.0 L 1014.0 372.0" marker-end="url(#arrow-dependency)"><title>uses: geo.opsd_conventional_power_plants_de -&gt; geo.power_plant_gauge_station_matches</title></path>
+    <path class="edge dependency" d="M 2108.0 272.5 L 2066.0 272.5 L 2066.0 148.0 L 1056.0 148.0 L 1056.0 372.0 L 1014.0 372.0" marker-end="url(#arrow-dependency)"><title>uses: pegel_online.stations_with_sufficient_water_level_history_15min -&gt; geo.power_plant_gauge_station_matches</title></path>
+    <path class="edge dependency" d="M 1014.0 1052.0 L 1063.0 1052.0 L 1063.0 372.0 L 1014.0 372.0" marker-end="url(#arrow-dependency)"><title>uses: geo.resource_location_resolutions -&gt; geo.power_plant_gauge_station_matches</title></path>
+    <path class="edge dependency" d="M 1014.0 1144.0 L 1070.0 1144.0 L 1070.0 372.0 L 1014.0 372.0" marker-end="url(#arrow-dependency)"><title>uses: geo.resource_locations -&gt; geo.power_plant_gauge_station_matches</title></path>
+    <path class="edge dependency" d="M 1014.0 372.0 L 1077.0 372.0 L 1077.0 272.5 L 1014.0 272.5" marker-end="url(#arrow-dependency)"><title>uses: geo.power_plant_gauge_station_matches -&gt; geo.evaluable_power_plant_gauge_station_matches</title></path>
+    <path class="edge dependency" d="M 2398.0 471.5 L 2412.0 471.5 L 2412.0 578.5 L 2398.0 578.5" marker-end="url(#arrow-dependency)"><title>uses: pegel_online.water_level_history_interpolated_15_min -&gt; pegel_online.water_level_reference_stats_monthly</title></path>
+    <path class="edge dependency" d="M 2398.0 471.5 L 2419.0 471.5 L 2419.0 685.5 L 2398.0 685.5" marker-end="url(#arrow-dependency)"><title>uses: pegel_online.water_level_history_interpolated_15_min -&gt; pegel_online.water_level_reference_stats_overall</title></path>
+    <path class="edge dependency" d="M 668.0 1025.0 L 696.0 1025.0 L 696.0 1548.0 L 668.0 1548.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.unavailability_metadata -&gt; entsoe.unavailability</title></path>
+    <path class="edge dependency" d="M 668.0 1153.0 L 703.0 1153.0 L 703.0 1548.0 L 668.0 1548.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.unavailability_periods -&gt; entsoe.unavailability</title></path>
+    <path class="edge dependency" d="M 668.0 1025.0 L 710.0 1025.0 L 710.0 1640.0 L 668.0 1640.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.unavailability_metadata -&gt; entsoe.unavailability_latest</title></path>
+    <path class="edge dependency" d="M 668.0 1153.0 L 717.0 1153.0 L 717.0 1640.0 L 668.0 1640.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.unavailability_periods -&gt; entsoe.unavailability_latest</title></path>
+    <path class="edge dependency" d="M 668.0 1640.0 L 724.0 1640.0 L 724.0 449.0 L 668.0 449.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.unavailability_latest -&gt; entsoe.unavailability_timeseries</title></path>
+    <path class="edge dependency" d="M 668.0 449.0 L 731.0 449.0 L 731.0 541.0 L 668.0 541.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.unavailability_timeseries -&gt; entsoe.unavailability_timeseries_cleaned</title></path>
+    <path class="edge dependency" d="M 2800.0 375.0 L 2786.0 375.0 L 2786.0 108.0 L 336.0 108.0 L 336.0 265.0 L 322.0 265.0" marker-end="url(#arrow-dependency)"><title>uses: smard.power_plant_generation -&gt; analytics.smard_generation_by_resource_hour</title></path>
+    <path class="edge dependency" d="M 2800.0 669.0 L 2779.0 669.0 L 2779.0 118.0 L 343.0 118.0 L 343.0 265.0 L 322.0 265.0" marker-end="url(#arrow-dependency)"><title>uses: smard.accepted_power_plant_name_matches -&gt; analytics.smard_generation_by_resource_hour</title></path>
+    <path class="edge dependency" d="M 724.0 272.5 L 696.0 272.5 L 696.0 128.0 L 350.0 128.0 L 350.0 265.0 L 322.0 265.0" marker-end="url(#arrow-dependency)"><title>uses: geo.evaluable_power_plant_gauge_station_matches -&gt; analytics.smard_generation_by_resource_hour</title></path>
+    <path class="edge dependency" d="M 724.0 272.5 L 689.0 272.5 L 689.0 138.0 L 357.0 138.0 L 357.0 541.0 L 322.0 541.0" marker-end="url(#arrow-dependency)"><title>uses: geo.evaluable_power_plant_gauge_station_matches -&gt; analytics.timeseries_history_warmup</title></path>
+    <path class="edge dependency" d="M 724.0 556.0 L 682.0 556.0 L 682.0 148.0 L 364.0 148.0 L 364.0 357.0 L 322.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: geo.mastr_name_matches -&gt; analytics.timeseries</title></path>
+    <path class="edge dependency" d="M 724.0 648.0 L 675.0 648.0 L 675.0 158.0 L 371.0 158.0 L 371.0 357.0 L 322.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: geo.mastr_units -&gt; analytics.timeseries</title></path>
+    <path class="edge dependency" d="M 724.0 740.0 L 668.0 740.0 L 668.0 168.0 L 378.0 168.0 L 378.0 357.0 L 322.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: geo.opsd_conventional_power_plants_de -&gt; analytics.timeseries</title></path>
+    <path class="edge dependency" d="M 378.0 633.0 L 371.0 633.0 L 371.0 357.0 L 322.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.actual_generation -&gt; analytics.timeseries</title></path>
+    <path class="edge dependency" d="M 378.0 1272.0 L 336.0 1272.0 L 336.0 357.0 L 322.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.week_ahead_load_forecast -&gt; analytics.timeseries</title></path>
+    <path class="edge dependency" d="M 378.0 924.0 L 343.0 924.0 L 343.0 357.0 L 322.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.day_ahead_prices -&gt; analytics.timeseries</title></path>
+    <path class="edge dependency" d="M 2454.0 283.0 L 2426.0 283.0 L 2426.0 128.0 L 350.0 128.0 L 350.0 357.0 L 322.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: ref.german_holidays -&gt; analytics.timeseries</title></path>
+    <path class="edge dependency" d="M 2108.0 471.5 L 2073.0 471.5 L 2073.0 138.0 L 357.0 138.0 L 357.0 357.0 L 322.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: pegel_online.water_level_history_interpolated_15_min -&gt; analytics.timeseries</title></path>
+    <path class="edge dependency" d="M 1762.0 770.0 L 1720.0 770.0 L 1720.0 148.0 L 364.0 148.0 L 364.0 357.0 L 322.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: open_meteo.historical_weather -&gt; analytics.timeseries</title></path>
+    <path class="edge dependency" d="M 1762.0 880.0 L 1713.0 880.0 L 1713.0 158.0 L 371.0 158.0 L 371.0 357.0 L 322.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: open_meteo.historical_weather_forecast -&gt; analytics.timeseries</title></path>
+    <path class="edge dependency" d="M 1762.0 990.0 L 1706.0 990.0 L 1706.0 168.0 L 378.0 168.0 L 378.0 357.0 L 322.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: open_meteo.historical_weather_forecast_synth -&gt; analytics.timeseries</title></path>
+    <path class="edge dependency" d="M 1070.0 265.0 L 1007.0 265.0 L 1007.0 178.0 L 385.0 178.0 L 385.0 357.0 L 322.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: market.rebap_imbalance_prices -&gt; analytics.timeseries</title></path>
+    <path class="edge dependency" d="M 378.0 265.0 L 336.0 265.0 L 336.0 357.0 L 322.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.day_ahead_load_processed -&gt; analytics.timeseries</title></path>
+    <path class="edge dependency" d="M 724.0 272.5 L 703.0 272.5 L 703.0 118.0 L 343.0 118.0 L 343.0 357.0 L 322.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: geo.evaluable_power_plant_gauge_station_matches -&gt; analytics.timeseries</title></path>
+    <path class="edge dependency" d="M 378.0 1640.0 L 350.0 1640.0 L 350.0 357.0 L 322.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.unavailability_latest -&gt; analytics.timeseries</title></path>
+    <path class="edge dependency" d="M 378.0 541.0 L 357.0 541.0 L 357.0 357.0 L 322.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: entsoe.unavailability_timeseries_cleaned -&gt; analytics.timeseries</title></path>
+    <path class="edge dependency" d="M 322.0 265.0 L 364.0 265.0 L 364.0 357.0 L 322.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: analytics.smard_generation_by_resource_hour -&gt; analytics.timeseries</title></path>
+    <path class="edge dependency" d="M 322.0 541.0 L 371.0 541.0 L 371.0 357.0 L 322.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: analytics.timeseries_history_warmup -&gt; analytics.timeseries</title></path>
+    <path class="edge dependency" d="M 2108.0 578.5 L 2052.0 578.5 L 2052.0 168.0 L 378.0 168.0 L 378.0 449.0 L 322.0 449.0" marker-end="url(#arrow-dependency)"><title>uses: pegel_online.water_level_reference_stats_monthly -&gt; analytics.timeseries_features</title></path>
+    <path class="edge dependency" d="M 2108.0 685.5 L 2045.0 685.5 L 2045.0 178.0 L 385.0 178.0 L 385.0 449.0 L 322.0 449.0" marker-end="url(#arrow-dependency)"><title>uses: pegel_online.water_level_reference_stats_overall -&gt; analytics.timeseries_features</title></path>
+    <path class="edge dependency" d="M 322.0 357.0 L 336.0 357.0 L 336.0 449.0 L 322.0 449.0" marker-end="url(#arrow-dependency)"><title>uses: analytics.timeseries -&gt; analytics.timeseries_features</title></path>
+    <path class="edge dependency" d="M 322.0 357.0 L 343.0 357.0 L 343.0 118.0 L 1395.0 118.0 L 1395.0 449.0 L 1416.0 449.0" marker-end="url(#arrow-dependency)"><title>uses: analytics.timeseries -&gt; ml.known_futures</title></path>
+    <path class="edge dependency" d="M 322.0 449.0 L 350.0 449.0 L 350.0 128.0 L 1388.0 128.0 L 1388.0 449.0 L 1416.0 449.0" marker-end="url(#arrow-dependency)"><title>uses: analytics.timeseries_features -&gt; ml.known_futures</title></path>
+    <path class="edge dependency" d="M 1706.0 449.0 L 1741.0 449.0 L 1741.0 265.0 L 1706.0 265.0" marker-end="url(#arrow-dependency)"><title>uses: ml.known_futures -&gt; ml.known_at_t</title></path>
+    <path class="edge dependency" d="M 322.0 265.0 L 364.0 265.0 L 364.0 148.0 L 1374.0 148.0 L 1374.0 541.0 L 1416.0 541.0" marker-end="url(#arrow-dependency)"><title>uses: analytics.smard_generation_by_resource_hour -&gt; ml.known_futures_smard</title></path>
+    <path class="edge dependency" d="M 322.0 449.0 L 371.0 449.0 L 371.0 158.0 L 1367.0 158.0 L 1367.0 541.0 L 1416.0 541.0" marker-end="url(#arrow-dependency)"><title>uses: analytics.timeseries_features -&gt; ml.known_futures_smard</title></path>
+    <path class="edge dependency" d="M 1706.0 449.0 L 1762.0 449.0 L 1762.0 541.0 L 1706.0 541.0" marker-end="url(#arrow-dependency)"><title>uses: ml.known_futures -&gt; ml.known_futures_smard</title></path>
+    <path class="edge dependency" d="M 322.0 265.0 L 385.0 265.0 L 385.0 178.0 L 1353.0 178.0 L 1353.0 357.0 L 1416.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: analytics.smard_generation_by_resource_hour -&gt; ml.known_at_t_smard</title></path>
+    <path class="edge dependency" d="M 322.0 449.0 L 336.0 449.0 L 336.0 108.0 L 1402.0 108.0 L 1402.0 357.0 L 1416.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: analytics.timeseries_features -&gt; ml.known_at_t_smard</title></path>
+    <path class="edge dependency" d="M 1706.0 265.0 L 1727.0 265.0 L 1727.0 357.0 L 1706.0 357.0" marker-end="url(#arrow-dependency)"><title>uses: ml.known_at_t -&gt; ml.known_at_t_smard</title></path>
+</svg>

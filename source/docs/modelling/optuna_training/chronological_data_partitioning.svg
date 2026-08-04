@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="4000" height="1200" viewBox="0 0 4000 1200" role="img" aria-labelledby="title desc">
+<title id="title">Chronological LightGBM data partitioning</title>
+<desc id="desc">The two Optuna arms share the same chronological partitions. The natural-prevalence arm draws a capped reservoir sample for tuning and rereads every eligible outer-fitting row for its final fit; the sampled arm uses a capped 1:9 case-control pool for tuning and a fresh pool at the same ratio for its final fit. Inside the outer fitting interval, the search-validation set occupies the first quarter of the nominal 48-to-60-percent inner holdout, and the later confirmation set occupies the remaining three quarters. Separate calibration, threshold-selection, and test sets follow, with every downstream boundary protected by the fixed 168-hour purge.</desc>
+<defs>
+
+</defs>
+<rect x="0" y="0" width="4000" height="1200" fill="#ffffff"/>
+<text x="2000.0" y="58.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="50" font-weight="700" fill="#18242f">
+<tspan x="2000.0">Chronological LightGBM data partitioning</tspan>
+</text>
+<text x="2000.0" y="105.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#5a6673">
+<tspan x="2000.0">Nominal time boundaries · intervals and purge gaps are schematic, not to scale</tspan>
+</text>
+<line x1="80" y1="380" x2="80" y2="605" stroke="#566573" stroke-width="3" stroke-dasharray="12 9" stroke-linecap="round"/>
+<line x1="2090" y1="380" x2="2090" y2="785" stroke="#566573" stroke-width="3" stroke-dasharray="12 9" stroke-linecap="round"/>
+<g id="outer-fitting-set" role="group" aria-label="Outer fitting interval">
+  <rect x="80" y="210" width="2010" height="170" rx="9"
+        fill="#fff8dc" stroke="#d4a72c" stroke-width="3"/>
+<text x="1085.0" y="293.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#18242f">
+<tspan x="1085.0">Outer fitting interval</tspan>
+</text>
+<text x="1085.0" y="324.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#263238">
+<tspan x="1085.0">Source rows for the arm-specific final refit: all eligible rows or a fresh 1:9 sample</tspan>
+</text>
+</g>
+<g id="outer-calibration-purge" role="group" aria-label="168 h purge">
+  <rect x="2090" y="210" width="170" height="170" rx="9"
+        fill="#f4f4f5" stroke="#71717a" stroke-width="3"/>
+<text x="2175.0" y="293.1" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#18242f">
+<tspan x="2175.0">168 h</tspan>
+<tspan x="2175.0" dy="22.8">purge</tspan>
+</text>
+</g>
+<g id="chronological-calibration-set" role="group" aria-label="Calibration set">
+  <rect x="2260" y="210" width="350" height="170" rx="9"
+        fill="#e6f0ff" stroke="#005ab5" stroke-width="3"/>
+<text x="2435.0" y="281.1" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#18242f">
+<tspan x="2435.0">Calibration set</tspan>
+</text>
+<text x="2435.0" y="310.1" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#263238">
+<tspan x="2435.0">Fit probability</tspan>
+<tspan x="2435.0" dy="22.8">calibration</tspan>
+</text>
+</g>
+<g id="calibration-threshold-purge" role="group" aria-label="168 h purge">
+  <rect x="2610" y="210" width="100" height="170" rx="9"
+        fill="#f4f4f5" stroke="#71717a" stroke-width="3"/>
+<text x="2660.0" y="293.6" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#18242f">
+<tspan x="2660.0">168 h</tspan>
+<tspan x="2660.0" dy="16.8">purge</tspan>
+</text>
+</g>
+<g id="chronological-threshold-selection-set" role="group" aria-label="Threshold-selection set">
+  <rect x="2710" y="210" width="400" height="170" rx="9"
+        fill="#e4fbf7" stroke="#00897b" stroke-width="3"/>
+<text x="2910.0" y="281.7" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#18242f">
+<tspan x="2910.0">Threshold-selection set</tspan>
+</text>
+<text x="2910.0" y="309.7" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#263238">
+<tspan x="2910.0">Select the MCC decision</tspan>
+<tspan x="2910.0" dy="21.6">threshold</tspan>
+</text>
+</g>
+<g id="threshold-test-purge" role="group" aria-label="168 h purge">
+  <rect x="3110" y="210" width="100" height="170" rx="9"
+        fill="#f4f4f5" stroke="#71717a" stroke-width="3"/>
+<text x="3160.0" y="293.6" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#18242f">
+<tspan x="3160.0">168 h</tspan>
+<tspan x="3160.0" dy="16.8">purge</tspan>
+</text>
+</g>
+<g id="chronological-test-set" role="group" aria-label="Test set">
+  <rect x="3210" y="210" width="710" height="170" rx="9"
+        fill="#f4f4f5" stroke="#71717a" stroke-width="3"/>
+<text x="3565.0" y="293.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#18242f">
+<tspan x="3565.0">Test set</tspan>
+</text>
+<text x="3565.0" y="324.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#263238">
+<tspan x="3565.0">One-time final evaluation only</tspan>
+</text>
+</g>
+<g id="chronological-optuna-training-set" role="group" aria-label="Arm-specific Optuna training set">
+  <rect x="80" y="605" width="1050" height="180" rx="9"
+        fill="#eef2ff" stroke="#4f46e5" stroke-width="3"/>
+<text x="605.0" y="680.4" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#18242f">
+<tspan x="605.0">Arm-specific Optuna training set</tspan>
+</text>
+<text x="605.0" y="711.4" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="400" fill="#263238">
+<tspan x="605.0">Natural-prevalence reservoir or 1:9 case-control pool;</tspan>
+<tspan x="605.0" dy="25.2">each arm is capped at 160,000 rows</tspan>
+</text>
+</g>
+<g id="inner-search-purge" role="group" aria-label="168 h purge">
+  <rect x="1130" y="605" width="150" height="180" rx="9"
+        fill="#f4f4f5" stroke="#71717a" stroke-width="3"/>
+<text x="1205.0" y="693.2" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#18242f">
+<tspan x="1205.0">168 h</tspan>
+<tspan x="1205.0" dy="21.6">purge</tspan>
+</text>
+</g>
+<g id="chronological-search-validation-set" role="group" aria-label="Search-validation set">
+  <rect x="1280" y="605" width="340" height="180" rx="9"
+        fill="#e6f0ff" stroke="#005ab5" stroke-width="3"/>
+<text x="1450.0" y="681.2" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#18242f">
+<tspan x="1450.0">Search-validation set</tspan>
+</text>
+<text x="1450.0" y="709.2" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#263238">
+<tspan x="1450.0">Early stopping and trial</tspan>
+<tspan x="1450.0" dy="21.6">ranking</tspan>
+</text>
+</g>
+<g id="inner-confirmation-purge" role="group" aria-label="168 h purge">
+  <rect x="1620" y="605" width="150" height="180" rx="9"
+        fill="#f4f4f5" stroke="#71717a" stroke-width="3"/>
+<text x="1695.0" y="693.2" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#18242f">
+<tspan x="1695.0">168 h</tspan>
+<tspan x="1695.0" dy="21.6">purge</tspan>
+</text>
+</g>
+<g id="chronological-confirmation-set" role="group" aria-label="Confirmation set">
+  <rect x="1770" y="605" width="320" height="180" rx="9"
+        fill="#e4fbf7" stroke="#00897b" stroke-width="3"/>
+<text x="1930.0" y="681.2" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#18242f">
+<tspan x="1930.0">Confirmation set</tspan>
+</text>
+<text x="1930.0" y="709.2" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#263238">
+<tspan x="1930.0">Independent Top-K</tspan>
+<tspan x="1930.0" dy="21.6">comparison</tspan>
+</text>
+</g>
+<text x="1085.5" y="515.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#5a6673">
+<tspan x="1085.5">Optuna selection partitions nested inside the outer fitting interval</tspan>
+</text>
+<text x="80.0" y="855.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#5a6673">
+<tspan x="80.0">0%</tspan>
+</text>
+<text x="1280.5" y="855.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#5a6673">
+<tspan x="1280.5">48%</tspan>
+</text>
+<text x="1770.5" y="855.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#5a6673">
+<tspan x="1770.5">51%</tspan>
+</text>
+<text x="2260.5" y="855.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#5a6673">
+<tspan x="2260.5">60%</tspan>
+</text>
+<text x="2700.5" y="855.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#5a6673">
+<tspan x="2700.5">70%</tspan>
+</text>
+<text x="3210.5" y="855.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#5a6673">
+<tspan x="3210.5">80%</tspan>
+</text>
+<text x="3921.0" y="855.0" text-anchor="end" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#5a6673">
+<tspan x="3921.0">100%</tspan>
+</text>
+<text x="2000.5" y="950.0" text-anchor="middle" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#5a6673">
+<tspan x="2000.5">The 48–60% inner holdout is split in time: its first 25% feeds search validation and its later 75% feeds confirmation</tspan>
+</text>
+<rect x="100" y="1071" width="24" height="24" rx="4"
+      fill="#fff8dc" stroke="#d4a72c" stroke-width="3"/>
+<text x="136.0" y="1090.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#263238">
+<tspan x="136.0">Eligible fitting interval</tspan>
+</text>
+<rect x="820" y="1071" width="24" height="24" rx="4"
+      fill="#eef2ff" stroke="#4f46e5" stroke-width="3"/>
+<text x="856.0" y="1090.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#263238">
+<tspan x="856.0">Arm-specific Optuna fitting sample</tspan>
+</text>
+<rect x="1580" y="1071" width="24" height="24" rx="4"
+      fill="#e6f0ff" stroke="#005ab5" stroke-width="3"/>
+<text x="1616.0" y="1090.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#263238">
+<tspan x="1616.0">Search validation / calibration</tspan>
+</text>
+<rect x="2580" y="1071" width="24" height="24" rx="4"
+      fill="#e4fbf7" stroke="#00897b" stroke-width="3"/>
+<text x="2616.0" y="1090.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#263238">
+<tspan x="2616.0">Confirmation / threshold</tspan>
+</text>
+<rect x="3400" y="1071" width="24" height="24" rx="4"
+      fill="#f4f4f5" stroke="#71717a" stroke-width="3"/>
+<text x="3436.0" y="1090.0" text-anchor="start" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#263238">
+<tspan x="3436.0">Purge / final test</tspan>
+</text>
+</svg>

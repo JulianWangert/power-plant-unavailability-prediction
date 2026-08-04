@@ -1,0 +1,4 @@
+# Local data, model artefacts, and Graphify's own generated files.
+/data/
+/outputs/
+/docs/graphify/

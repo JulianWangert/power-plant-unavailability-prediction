@@ -1,0 +1,34 @@
+{
+  "release_name": "power-plant-unavailability-prediction",
+  "release_date": "2026-08-04",
+  "release_type": "one-time academic portfolio snapshot",
+  "source": {
+    "repository": "JulianWangert/power-plant-unavailability",
+    "branch": "main",
+    "commit": "4c6fe16a79b30ed449fef275a02f4eb91d886f3b",
+    "tracked_file_count": 319,
+    "git_blob_bytes": 7080272,
+    "export_method": "git archive HEAD",
+    "original_git_history_included": false,
+    "uncommitted_files_included": false
+  },
+  "thesis": {
+    "path": "thesis/Modelling_Power_Plant_Outages_in_Germany.pdf",
+    "title": "Modelling expected and unexpected outages of power plants in Germany",
+    "pages": 97,
+    "bytes": 3161345,
+    "format": "PDF/A-2b:2010",
+    "sha256": "4d8342a81e7b5eb8cd94340ed8000d1e90caefc2e489cf7a6249089009db527a",
+    "public_distribution_copy": true,
+    "official_source_pdf_sha256": "965f05c7cc182fd92f8ad620a0a02e406dd12fc82c6193f098cc24c0698b17bc",
+    "cover_note": "The public distribution copy uses a neutral title page. The official thesis PDF and protected thesis sources remain unchanged."
+  },
+  "excluded_from_release": [
+    "raw source data",
+    "credentials and local environment files",
+    "trained model artefacts",
+    "large model-input exports",
+    "generated outputs not tracked in the source commit",
+    "original development-repository history"
+  ]
+}

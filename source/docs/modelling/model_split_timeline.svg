@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg role="img" aria-labelledby="title desc" xmlns:xlink="http://www.w3.org/1999/xlink" width="584.39952pt" height="209.873915pt" viewBox="0 0 584.39952 209.873915" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title id="title">Generic chronological model split</title>
+ <desc id="desc">Nominal 60/10/10/20 fitting, probability-calibration, threshold-selection, and test partitions separated by fixed purge gaps.</desc>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Generic chronological model split</dc:title>
+    <dc:description>Nominal 60/10/10/20 fitting, probability-calibration, threshold-selection, and test partitions separated by fixed purge gaps.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>docs.scripts.generate_model_split_timeline</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 209.873915 
+L 584.39952 209.873915 
+L 584.39952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 7.2 180.487711 
+L 577.19952 180.487711 
+L 577.19952 7.2 
+L 7.2 7.2 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="PolyCollection_1">
+    <defs>
+     <path id="m296a3a106f" d="M 7.2 -121.747675 
+L 7.2 -160.451529 
+L 341.219719 -160.451529 
+L 341.219719 -121.747675 
+z
+" style="stroke: #1f2937; stroke-width: 0.9"/>
+    </defs>
+    <g clip-path="url(#p825b64d2f5)">
+     <use xlink:href="#m296a3a106f" x="0" y="209.873915" style="fill: #c9dfec; stroke: #1f2937; stroke-width: 0.9"/>
+    </g>
+   </g>
+   <g id="PolyCollection_2">
+    <defs>
+     <path id="m150556aca9" d="M 349.199712 -121.747675 
+L 349.199712 -160.451529 
+L 398.219671 -160.451529 
+L 398.219671 -121.747675 
+z
+" style="stroke: #1f2937; stroke-width: 0.9"/>
+    </defs>
+    <g clip-path="url(#p825b64d2f5)">
+     <use xlink:href="#m150556aca9" x="0" y="209.873915" style="fill: #f3dca6; stroke: #1f2937; stroke-width: 0.9"/>
+    </g>
+   </g>
+   <g id="PolyCollection_3">
+    <defs>
+     <path id="m9c34bcab58" d="M 406.199664 -121.747675 
+L 406.199664 -160.451529 
+L 455.219623 -160.451529 
+L 455.219623 -121.747675 
+z
+" style="stroke: #1f2937; stroke-width: 0.9"/>
+    </defs>
+    <g clip-path="url(#p825b64d2f5)">
+     <use xlink:href="#m9c34bcab58" x="0" y="209.873915" style="fill: #c7dfd6; stroke: #1f2937; stroke-width: 0.9"/>
+    </g>
+   </g>
+   <g id="PolyCollection_4">
+    <defs>
+     <path id="mf9e497571e" d="M 463.199616 -121.747675 
+L 463.199616 -160.451529 
+L 577.19952 -160.451529 
+L 577.19952 -121.747675 
+z
+" style="stroke: #1f2937; stroke-width: 0.9"/>
+    </defs>
+    <g clip-path="url(#p825b64d2f5)">
+     <use xlink:href="#mf9e497571e" x="0" y="209.873915" style="fill: #edc5ba; stroke: #1f2937; stroke-width: 0.9"/>
+    </g>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="LineCollection_1">
+    <path d="M 7.2 165.973765 
+L 7.2 161.5756 
+" style="fill: none; stroke: #374151; stroke-width: 0.8"/>
+   </g>
+   <g id="LineCollection_2">
+    <path d="M 349.199712 165.973765 
+L 349.199712 161.5756 
+" style="fill: none; stroke: #374151; stroke-width: 0.8"/>
+   </g>
+   <g id="LineCollection_3">
+    <path d="M 406.199664 165.973765 
+L 406.199664 161.5756 
+" style="fill: none; stroke: #374151; stroke-width: 0.8"/>
+   </g>
+   <g id="LineCollection_4">
+    <path d="M 463.199616 165.973765 
+L 463.199616 161.5756 
+" style="fill: none; stroke: #374151; stroke-width: 0.8"/>
+   </g>
+   <g id="LineCollection_5">
+    <path d="M 577.19952 165.973765 
+L 577.19952 161.5756 
+" style="fill: none; stroke: #374151; stroke-width: 0.8"/>
+   </g>
+   <g id="PolyCollection_5">
+    <path d="M 341.219719 88.126241 
+L 341.219719 49.422386 
+L 349.199712 49.422386 
+L 349.199712 88.126241 
+z
+" clip-path="url(#p825b64d2f5)" style="fill: url(#h0dd8d33e1a); stroke: #991b1b; stroke-width: 0.8"/>
+   </g>
+   <g id="PolyCollection_6">
+    <path d="M 398.219671 88.126241 
+L 398.219671 49.422386 
+L 406.199664 49.422386 
+L 406.199664 88.126241 
+z
+" clip-path="url(#p825b64d2f5)" style="fill: url(#h0dd8d33e1a); stroke: #991b1b; stroke-width: 0.8"/>
+   </g>
+   <g id="PolyCollection_7">
+    <path d="M 455.219623 88.126241 
+L 455.219623 49.422386 
+L 463.199616 49.422386 
+L 463.199616 88.126241 
+z
+" clip-path="url(#p825b64d2f5)" style="fill: url(#h0dd8d33e1a); stroke: #991b1b; stroke-width: 0.8"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 9.196077 163.774683 
+Q 292.198922 163.774683 574.083732 163.774683 
+" style="fill: none; stroke: #374151; stroke-linecap: round"/>
+    <path d="M 570.083732 161.774683 
+L 574.083732 163.774683 
+L 570.083732 165.774683 
+" style="fill: none; stroke: #374151; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #374151" x="7.2" y="175.950969" transform="rotate(-0 7.2 175.950969)">2016</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #374151" x="349.199712" y="175.950969" transform="rotate(-0 349.199712 175.950969)">2021</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #374151" x="406.199664" y="175.950969" transform="rotate(-0 406.199664 175.950969)">2022</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #374151" x="463.199616" y="175.950969" transform="rotate(-0 463.199616 175.950969)">2023</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #374151" x="577.19952" y="175.950969" transform="rotate(-0 577.19952 175.950969)">2025</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #4b5563" x="292.19976" y="200.885384" transform="rotate(-0 292.19976 200.885384)">Schematic timeline. Years use Europe/Berlin and the final full-baseline range; purge windows are not to scale.</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #111827" transform="translate(100.663766 65.89572)">Model training and tuning</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #111827" transform="translate(162.241891 77.171657)">60%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #111827" transform="translate(493.534724 65.934782)">Final test</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; fill: #111827" transform="translate(508.231599 77.132595)">20%</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 368.794211 100.921678 
+Q 370.893731 95.456439 372.99325 89.991201 
+" style="fill: none; stroke: #6b7280; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 8.7px; font-family: 'DejaVu Sans'; fill: #111827" transform="translate(308.715145 112.329542)">Probability calibration</text>
+    <text style="font-weight: 700; font-size: 8.7px; font-family: 'DejaVu Sans'; fill: #111827" transform="translate(353.037567 122.139608)">10%</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 450.204365 124.81898 
+Q 440.926405 107.356112 431.648446 89.893243 
+" style="fill: none; stroke: #6b7280; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 8.7px; font-family: 'DejaVu Sans'; fill: #111827" transform="translate(387.907777 136.079634)">Decision threshold selection</text>
+    <text style="font-weight: 700; font-size: 8.7px; font-family: 'DejaVu Sans'; fill: #111827" transform="translate(447.087488 145.821731)">10%</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 345.209715 31.427168 
+Q 345.209715 39.425287 345.209715 47.423406 
+" style="fill: none; stroke: #991b1b; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans'; fill: #991b1b" transform="translate(334.054497 17.07511)">168 h</text>
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans'; fill: #991b1b" transform="translate(325.270356 25.809404)">purge gap</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 402.209667 31.427168 
+Q 402.209667 39.425287 402.209667 47.423406 
+" style="fill: none; stroke: #991b1b; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans'; fill: #991b1b" transform="translate(391.054449 17.07511)">168 h</text>
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans'; fill: #991b1b" transform="translate(382.270308 25.809404)">purge gap</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 459.209619 31.427168 
+Q 459.209619 39.425287 459.209619 47.423406 
+" style="fill: none; stroke: #991b1b; stroke-width: 0.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans'; fill: #991b1b" transform="translate(448.054401 17.07511)">168 h</text>
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans'; fill: #991b1b" transform="translate(439.27026 25.809404)">purge gap</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p825b64d2f5">
+   <rect x="7.2" y="7.2" width="569.99952" height="173.287711"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <pattern id="h0dd8d33e1a" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#ef4444"/>
+   <path d="M -36 36 
+L 36 -36 
+M -33 39 
+L 39 -33 
+M -30 42 
+L 42 -30 
+M -27 45 
+L 45 -27 
+M -24 48 
+L 48 -24 
+M -21 51 
+L 51 -21 
+M -18 54 
+L 54 -18 
+M -15 57 
+L 57 -15 
+M -12 60 
+L 60 -12 
+M -9 63 
+L 63 -9 
+M -6 66 
+L 66 -6 
+M -3 69 
+L 69 -3 
+M 0 72 
+L 72 0 
+M 3 75 
+L 75 3 
+M 6 78 
+L 78 6 
+M 9 81 
+L 81 9 
+M 12 84 
+L 84 12 
+M 15 87 
+L 87 15 
+M 18 90 
+L 90 18 
+M 21 93 
+L 93 21 
+M 24 96 
+L 96 24 
+M 27 99 
+L 99 27 
+M 30 102 
+L 102 30 
+M 33 105 
+L 105 33 
+M 36 108 
+L 108 36 
+" style="fill: #991b1b; stroke: #991b1b; stroke-width: 1.0; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+ </defs>
+</svg>

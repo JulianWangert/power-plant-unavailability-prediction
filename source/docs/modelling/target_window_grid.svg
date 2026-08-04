@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg role="img" aria-labelledby="title desc" xmlns:xlink="http://www.w3.org/1999/xlink" width="516.959888pt" height="205.123349pt" viewBox="0 0 516.959888 205.123349" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title id="title">Chronological non-uniform target-window grid</title>
+ <desc id="desc">Nine consecutive future windows shown as equal-width chronological cells. Cell height encodes window duration on a logarithmic scale; color separates the dyadic short-horizon core from the extension through seven days.</desc>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Chronological non-uniform target-window grid</dc:title>
+    <dc:description>Nine consecutive future windows shown as equal-width chronological cells. Cell height encodes window duration on a logarithmic scale; color separates the dyadic short-horizon core from the extension through seven days.</dc:description>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>docs.scripts.generate_target_window_grid</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 205.123349
+L 516.959888 205.123349
+L 516.959888 -0
+L 0 -0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 391.780255 168.515228
+L 391.780255 15.586918
+" clip-path="url(#p6219abd71c)" style="fill: none; stroke-dasharray: 2.59,1.12; stroke-dashoffset: 0; stroke: #64748b; stroke-width: 0.7"/>
+   </g>
+   <g id="target-window-0-1">
+    <path d="M 35.427957 155.177145
+L 74.792455 155.177145
+L 74.792455 127.389473
+L 35.427957 127.389473
+z
+" clip-path="url(#p6219abd71c)" style="fill: #dbeafe; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="target-window-1-2">
+    <path d="M 87.223349 155.177145
+L 126.587847 155.177145
+L 126.587847 127.389473
+L 87.223349 127.389473
+z
+" clip-path="url(#p6219abd71c)" style="fill: #dbeafe; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="target-window-2-4">
+    <path d="M 139.018741 155.177145
+L 178.383239 155.177145
+L 178.383239 112.106253
+L 139.018741 112.106253
+z
+" clip-path="url(#p6219abd71c)" style="fill: #dbeafe; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="target-window-4-8">
+    <path d="M 190.814133 155.177145
+L 230.178632 155.177145
+L 230.178632 96.823033
+L 190.814133 96.823033
+z
+" clip-path="url(#p6219abd71c)" style="fill: #dbeafe; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="target-window-8-16">
+    <path d="M 242.609526 155.177145
+L 281.974024 155.177145
+L 281.974024 81.539813
+L 242.609526 81.539813
+z
+" clip-path="url(#p6219abd71c)" style="fill: #dbeafe; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="target-window-16-32">
+    <path d="M 294.404918 155.177145
+L 333.769416 155.177145
+L 333.769416 66.256593
+L 294.404918 66.256593
+z
+" clip-path="url(#p6219abd71c)" style="fill: #dbeafe; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="target-window-32-64">
+    <path d="M 346.20031 155.177145
+L 385.564808 155.177145
+L 385.564808 50.973373
+L 346.20031 50.973373
+z
+" clip-path="url(#p6219abd71c)" style="fill: #dbeafe; stroke: #2563eb; stroke-linejoin: miter"/>
+   </g>
+   <g id="target-window-64-96">
+    <path d="M 397.995702 155.177145
+L 437.3602 155.177145
+L 437.3602 50.973373
+L 397.995702 50.973373
+z
+" clip-path="url(#p6219abd71c)" style="fill: #fef3c7; stroke: #b45309; stroke-linejoin: miter"/>
+   </g>
+   <g id="target-window-96-168">
+    <path d="M 449.791095 155.177145
+L 489.155593 155.177145
+L 489.155593 33.093152
+L 449.791095 33.093152
+z
+" clip-path="url(#p6219abd71c)" style="fill: #fef3c7; stroke: #b45309; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 35.427957 21.422329
+L 385.564808 21.422329
+" clip-path="url(#p6219abd71c)" style="fill: none; stroke: #2563eb; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 600; font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #2563eb" x="210.496382" y="16.146182" transform="rotate(-0 210.496382 16.146182)">Short horizon: duration doubles after 2 h</text>
+   </g>
+   <g id="line2d_3">
+    <path d="M 397.995702 21.422329
+L 489.155593 21.422329
+" clip-path="url(#p6219abd71c)" style="fill: none; stroke: #b45309; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 600; font-size: 6.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #b45309" x="443.575647" y="16.342619" transform="rotate(-0 443.575647 16.342619)">Long-horizon extension</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 7.6px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #64748b" x="390.744347" y="29.420156" transform="rotate(-0 390.744347 29.420156)">Transition at 64 h</text>
+   </g>
+   <g id="patch_2">
+    <path d="M 30.248418 153.17644
+Q 30.248418 94.133414 30.248418 35.984814
+" style="fill: none; stroke: #64748b; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 28.648418 39.184814
+L 30.248418 35.984814
+L 31.848418 39.184814
+z
+" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans'; fill: #52606d" transform="translate(14.566781 127.160836) rotate(-90)">Window duration</text>
+    <text style="font-size: 7.8px; font-family: 'DejaVu Sans'; fill: #52606d" transform="translate(23.301075 140.241071) rotate(-90)">(log₂-scaled cell height)</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 36.394363 177.963037
+Q 267.472073 177.963037 497.655356 177.963037
+" style="fill: none; stroke: #64748b; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 494.455356 176.363037
+L 497.655356 177.963037
+L 494.455356 179.563037
+z
+" style="fill: #64748b; stroke: #64748b; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 8.8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52606d" x="262.291775" y="194.653224" transform="rotate(-0 262.291775 194.653224)">Consecutive target windows after reference time t (equal-width cells)</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 600; font-size: 8.1px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #b45309" x="501.586487" y="186.896539" transform="rotate(-0 501.586487 186.896539)">168 h = 7 days</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 600; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172033" x="55.110206" y="143.656372" transform="rotate(-0 55.110206 143.656372)">1 h</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52606d" x="55.110206" y="167.445168" transform="rotate(-0 55.110206 167.445168)">0–1 h</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 600; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172033" x="106.905598" y="143.656372" transform="rotate(-0 106.905598 143.656372)">1 h</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52606d" x="106.905598" y="167.445168" transform="rotate(-0 106.905598 167.445168)">1–2 h</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 600; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172033" x="158.70099" y="136.014762" transform="rotate(-0 158.70099 136.014762)">2 h</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52606d" x="158.70099" y="167.445168" transform="rotate(-0 158.70099 167.445168)">2–4 h</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 600; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172033" x="210.496382" y="128.373152" transform="rotate(-0 210.496382 128.373152)">4 h</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52606d" x="210.496382" y="167.445168" transform="rotate(-0 210.496382 167.445168)">4–8 h</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 600; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172033" x="262.291775" y="120.731542" transform="rotate(-0 262.291775 120.731542)">8 h</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52606d" x="262.291775" y="167.445168" transform="rotate(-0 262.291775 167.445168)">8–16 h</text>
+   </g>
+   <g id="text_17">
+    <text style="font-weight: 600; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172033" x="314.087167" y="113.089932" transform="rotate(-0 314.087167 113.089932)">16 h</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52606d" x="314.087167" y="167.445168" transform="rotate(-0 314.087167 167.445168)">16–32 h</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 600; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172033" x="365.882559" y="105.448322" transform="rotate(-0 365.882559 105.448322)">32 h</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52606d" x="365.882559" y="167.445168" transform="rotate(-0 365.882559 167.445168)">32–64 h</text>
+   </g>
+   <g id="text_21">
+    <text style="font-weight: 600; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172033" x="417.677951" y="105.448322" transform="rotate(-0 417.677951 105.448322)">32 h</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52606d" x="417.677951" y="167.445168" transform="rotate(-0 417.677951 167.445168)">64–96 h</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 600; font-size: 8.6px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #172033" x="469.473344" y="96.508211" transform="rotate(-0 469.473344 96.508211)">72 h</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 8.1px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52606d" x="469.473344" y="167.445168" transform="rotate(-0 469.473344 167.445168)">96–168 h</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6219abd71c">
+   <rect x="16.263662" y="8.64" width="492.056226" height="186.551394"/>
+  </clipPath>
+ </defs>
+</svg>
